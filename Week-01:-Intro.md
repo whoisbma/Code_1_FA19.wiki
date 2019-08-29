@@ -3,7 +3,7 @@
 * Class intro, syllabus, expectations
 * What is code, what is programming?
 * Brief aside on history of computing: Alan Turing, Charles Babbage, Ada Lovelace
-* Islamic tile art & Sol Lewitt programmer/computer drawing exercise
+* Islamic tile art & Sol Lewitt programmer/computer drawing exercise (source: [Ramsey Nasser](http://nas.sr/))
 * What is Processing / P5?
 * Canvas, coordinate system, pixels, sequential execution
 * Simple drawing functions - `rect()`, `ellipse()`, `line()`, `triangle()`
