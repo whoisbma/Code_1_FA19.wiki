@@ -66,7 +66,9 @@ Make sure all of this is inside the program's `draw()` function - this is becaus
 
 Paste your code and comments directly into the assignment body area in canvas. This is due noon before next class on the following Wednesday.
 
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png =250x)
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+
+![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png)
 ![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/2.png)
 ![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/3.png)
 ![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/4.png)
