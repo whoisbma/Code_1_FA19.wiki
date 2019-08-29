@@ -68,6 +68,25 @@ Paste your code and comments directly into the assignment body area in canvas. T
 
 <img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
 
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+
+
 ![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png)
 ![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/2.png)
 ![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/3.png)
