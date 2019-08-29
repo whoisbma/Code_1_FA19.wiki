@@ -2,6 +2,7 @@
 
 * Class intro, syllabus, expectations
 * What is code, what is programming?
+* Islamic tile art & Sol Lewitt programmer/computer drawing exercise
 * What is Processing / P5?
 * Canvas, coordinate system, pixels, sequential execution
 * Simple drawing functions - `rect()`, `ellipse()`, `line()`, `triangle()`
@@ -54,6 +55,8 @@ Other than that, everything is so far exactly the same.
 
 ## Reading
 
-Read chapter 1 of FORM + CODE 
+Read chapter 1 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.  
 
 ## Homework
+
+Google some islamic tile art, Sol Lewitt
