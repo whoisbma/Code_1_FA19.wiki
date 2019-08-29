@@ -7,7 +7,7 @@
 * Simple drawing functions - `rect()`, `ellipse()`, `line()`, `triangle()`
 * Functions that take colors as arguments - `fill()`, `stroke()`, `background()`
 * System variables - `mouseX`, `mouseY`, `width`, `height`
-* `setup()` and `draw()`
+* Using `setup()` and `draw()`
 * Printing to console - `println()`, `console.log()`
 * Simple math operators - `+`, `-`, `*`, `/`
 * Using `//` for code comments
@@ -18,7 +18,7 @@
 
 The updated syllabus is online [here](https://docs.google.com/document/d/17LpMR6nGyghVZiUxaiFLMTSerWxXGJDiA0tIZBVFw0k/edit?usp=sharing) - please make sure you review it thoroughly, especially if you missed the first class.
 
-If you don't remember what the topics above are about, look for them on the [Processing](https://processing.org/reference/) or [P5.js reference](https://p5js.org/reference/) pages.
+If you don't remember what the functions and commands above are or how to use them, look for them on the [Processing](https://processing.org/reference/) or [P5.js reference](https://p5js.org/reference/) pages.
 
 Make sure that you can run the examples I've posted ________ here _____. If you're feeling a little lost about these intro topics, or missed the first class, these videos will get you up to speed. Feel free to use either the Processing IDE or the P5js web editor but please give them both a try.
 
