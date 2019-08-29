@@ -1,6 +1,6 @@
 ## Topics:
 
-* Class intro, syllabus, expectations, etc.
+* Class intro, syllabus, expectations
 * What is code, what is programming?
 * What is Processing / P5
 * Canvas, x and y coordinates, pixels, colors
