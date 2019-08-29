@@ -2,15 +2,23 @@
 
 * Class intro, syllabus, expectations
 * What is code, what is programming?
-* What is Processing / P5
-* Canvas, x and y coordinates, pixels, colors
-* Simple drawing functions and system variables
+* What is Processing / P5?
+* Canvas, coordinate system, pixels
+* Simple drawing functions - `rect()`, `ellipse()`, `line()`, `triangle()`
+* Functions that take colors as arguments - `fill()`, `stroke()`, `background()`
+* System variables - `mouseX`, `mouseY`, `width`, `height`
 * `setup()` and `draw()`
-* `println()`, `console.log()`, code comments
+* Printing to console - `println()`, `console.log()`
+* Simple math operators - `+`, `-`, `*`, `/`
+* Using `//` for code comments
+* Mapping values from one range to another with `map()`
+* Getting random values with `random()`
 
 ## Review
 
 The updated syllabus is online [here](https://docs.google.com/document/d/17LpMR6nGyghVZiUxaiFLMTSerWxXGJDiA0tIZBVFw0k/edit?usp=sharing) - please make sure you review it thoroughly, especially if you missed the first class.
+
+If you don't remember what the topics above are about, look for them on the Processing or P5.js reference pages.
 
 Make sure that you can run the examples I've posted ________ here _____. If you're feeling a little lost about these intro topics, or missed the first class, these videos will get you up to speed. Feel free to use either the Processing IDE or the P5js web editor but please give them both a try.
 
