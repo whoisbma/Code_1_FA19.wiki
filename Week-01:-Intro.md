@@ -65,7 +65,7 @@ Read chapter 1 of FORM + CODE and post a short (~100 word) reading response to t
 
 ## Homework
 
-Pick one of the Islamic tile art or Sol Lewitt examples we used in class, posted here below (right click to get to the original image size URL), or find some other art or visuals that you are interested in. Mondrian would be a good example as well. Use P5js or Processing drawing functions to attempt to reproduce the work. Try to use some drawing functions we didn't use in class that you can find on the reference pages, like `arc()`, and add some color too because why not?
+Pick one of the Islamic tile art or Sol Lewitt or other examples we used in class, posted here below (right click to get to the original image size URL), or find some other art or visuals that you are interested in. Mondrian would be a good example as well. Use P5js or Processing drawing functions to attempt to reproduce the work. Try to use some drawing functions we didn't use in class that you can find on the reference pages, like `arc()`, and add some color too because why not?
 
 One important recommendation that I have is: for anything that has rectangles at weird angles, try using `line()` with `strokeWeight()` for now, rather than getting into rotations right away.
 
