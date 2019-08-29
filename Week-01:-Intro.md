@@ -3,7 +3,7 @@
 * Class intro, syllabus, expectations
 * What is code, what is programming?
 * What is Processing / P5?
-* Canvas, coordinate system, pixels
+* Canvas, coordinate system, pixels, sequential execution
 * Simple drawing functions - `rect()`, `ellipse()`, `line()`, `triangle()`
 * Functions that take colors as arguments - `fill()`, `stroke()`, `background()`
 * System variables - `mouseX`, `mouseY`, `width`, `height`
