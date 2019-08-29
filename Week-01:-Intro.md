@@ -68,37 +68,30 @@ Paste your code and comments directly into the assignment body area in canvas. T
 
 <img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
 
-<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/2.png" alt="drawing" width="200"/>
 
-<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/3.png" alt="drawing" width="200"/>
 
-<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/4.png" alt="drawing" width="200"/>
 
-<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/5.jpg" alt="drawing" width="200"/>
 
-<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/6.jpg" alt="drawing" width="200"/>
 
-<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/7.jpg" alt="drawing" width="200"/>
 
-<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/8.png" alt="drawing" width="200"/>
 
-<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/9.png" alt="drawing" width="200"/>
 
-<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png" alt="drawing" width="200"/>
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/10.png" alt="drawing" width="200"/>
 
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/11.png" alt="drawing" width="200"/>
 
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/1.png)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/2.png)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/3.png)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/4.png)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/5.jpg)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/6.jpg)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/7.jpg)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/8.png)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/9.png)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/10.png)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/11.png)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/12.png)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/13.jpg)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/14.jpg)
-![](https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/15.jpg)
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/12.png" alt="drawing" width="200"/>
+
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/13.jpg" alt="drawing" width="200"/>
+
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/14.jpg" alt="drawing" width="200"/>
+
+<img src="https://raw.githubusercontent.com/whoisbma/Code_1_FA19/master/assets/15.jpg" alt="drawing" width="200"/>
