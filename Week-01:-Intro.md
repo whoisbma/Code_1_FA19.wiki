@@ -4,7 +4,7 @@
 * What is code, what is programming?
 * Brief aside on history of computing: Alan Turing, Charles Babbage, Ada Lovelace
 * Islamic tile art & Sol Lewitt programmer/computer drawing exercise (source: [Ramsey Nasser](http://nas.sr/))
-* What is Processing / P5?
+* What is Processing / P5? What is open source software?
 * Canvas, coordinate system, pixels, sequential execution
 * Simple drawing functions that take coordinates and dimensions as arguments - `rect()`, `ellipse()`, `line()`, `triangle()`
 * Functions that take colors as arguments - `fill()`, `stroke()`, `background()`
