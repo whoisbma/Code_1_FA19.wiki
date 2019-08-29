@@ -2,6 +2,7 @@
 
 * Class intro, syllabus, expectations
 * What is code, what is programming?
+* Brief aside on history of computing: Alan Turing, Charles Babbage, Ada Lovelace
 * Islamic tile art & Sol Lewitt programmer/computer drawing exercise
 * What is Processing / P5?
 * Canvas, coordinate system, pixels, sequential execution
@@ -59,4 +60,8 @@ Read chapter 1 of FORM + CODE and post a short (~100 word) reading response to t
 
 ## Homework
 
-Google some islamic tile art, Sol Lewitt
+Pick one of the Islamic tile art or Sol Lewitt examples we used in class, posted here below, or find some other art or visuals that you are interested in. Mondrian would be a good example as well. Use P5js or Processing drawing functions to attempt to reproduce the work. Try to use some drawing functions we didn't use in class that you can find on the reference pages, like `arc()`. 
+
+Make sure all of this is inside the program's `draw()` function - this is because the final step is to do something that will create some kind of dynamic animation over time. This could be using mouse positions with `mouseX`, `mouseY`, mapping some value, using `random()`, or other thing that you can discover. Make it your own and have fun with it. 
+
+Paste your code and comments directly into the assignment body area in canvas. This is due noon before next class on the following Wednesday.
