@@ -6,7 +6,7 @@
 * Islamic tile art & Sol Lewitt programmer/computer drawing exercise (source: [Ramsey Nasser](http://nas.sr/))
 * What is Processing / P5?
 * Canvas, coordinate system, pixels, sequential execution
-* Simple drawing functions - `rect()`, `ellipse()`, `line()`, `triangle()`
+* Simple drawing functions that take coordinates and dimensions as arguments - `rect()`, `ellipse()`, `line()`, `triangle()`
 * Functions that take colors as arguments - `fill()`, `stroke()`, `background()`
 * System variables - `mouseX`, `mouseY`, `width`, `height`
 * Using `setup()` and `draw()`
