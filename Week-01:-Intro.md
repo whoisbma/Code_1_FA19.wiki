@@ -45,6 +45,7 @@ The differences between Processing and P5.js that we've covered so far include t
 * Slightly different rules about syntax. For example, javascript doesn't require the use of semicolons to end lines of code.
 * Somewhat different rules about what can go where - for example, putting a `background()` function outside of `setup()` or `draw()`. 
 * Processing sets the canvas size with `size(500, 500);` while P5.js uses `createCanvas(500, 500);` to get the same effect. 
+* How to write the setup and draw functions - Processing uses "void", P5.js uses "function".
 
 Other than that, everything is so far exactly the same. 
 
@@ -53,6 +54,10 @@ Other than that, everything is so far exactly the same.
 * [Some excellent long form reading on the question of what is code exactly](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
 * [A collection of interesting projects made with Processing](https://processing.org/exhibition/)
 * [A (wacky) video from the late 80s demonstrating some early connections between art and computing](https://youtu.be/ynTIY7AdKqo)
+
+## Examples
+
+Please see the 5 sketches posted here - [https://github.com/whoisbma/Code_1_FA19/tree/master/w01_intro](https://github.com/whoisbma/Code_1_FA19/tree/master/w01_intro) - note that these are written for Processing. Remember that if you want to run them in P5.js, you'll have to change the setup() and draw() functions, size(), and any use of println().
 
 ## Reading
 
