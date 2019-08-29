@@ -10,6 +10,8 @@
 
 ## Review
 
+The updated syllabus is online [here](https://docs.google.com/document/d/17LpMR6nGyghVZiUxaiFLMTSerWxXGJDiA0tIZBVFw0k/edit?usp=sharing) - please make sure you review it thoroughly, especially if you missed the first class.
+
 Make sure that you can run the examples I've posted ________ here _____. If you're feeling a little lost about these intro topics, or missed the first class, these videos will get you up to speed. Feel free to use either the Processing IDE or the P5js web editor but please give them both a try.
 
 If you are using the [p5.js web editor](https://editor.p5js.org/), follow along with these videos:
@@ -43,5 +45,7 @@ Other than that, everything is so far exactly the same.
 * [A (wacky) video from the late 80s demonstrating some early connections between art and computing](https://youtu.be/ynTIY7AdKqo)
 
 ## Reading
+
+Read chapter 1 of FORM + CODE 
 
 ## Homework
