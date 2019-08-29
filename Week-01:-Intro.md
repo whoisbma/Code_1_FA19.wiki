@@ -10,7 +10,7 @@
 
 ## Review
 
-If you're feeling a little lost about these intro topics, or missed the first class, these videos will get you up to speed. 
+If you're feeling a little lost about these intro topics, or missed the first class, these videos will get you up to speed. Feel free to use either the Processing IDE or the P5js web editor but please give them both a try.
 
 If you are using the [p5.js web editor](https://editor.p5js.org/), follow along with these videos:
 - https://youtu.be/yPWkPOfnGsw
@@ -20,6 +20,18 @@ If you are using the [p5.js web editor](https://editor.p5js.org/), follow along 
 - https://youtu.be/LuGsp5KeJMM
 - https://youtu.be/xJcrPJuem5Q
 - https://youtu.be/RnS0YNuLfQQ
+
+If you are using the [Processing IDE](https://processing.org/download/), follow these videos:
+- https://youtu.be/a562vsSI2Po
+- https://youtu.be/5N31KNgOO0g
+- https://youtu.be/o8dffrZ86gs
+- https://youtu.be/ibW4oA7-n8I
+
+The content of the videos is slightly different, but you should be able to apply the lessons of either to both programming environments (Processing or P5.js).
+
+The differences between Processing and P5.js that we've covered so far include things like:
+* slightly different rules about syntax. For example, javascript doesn't require the use of semicolons to end lines of code.
+* Processing sets the canvas size with `size(500, 500);` while P5.js uses `createCanvas(500, 500);` to get the same effect. 
 
 
 ## Resources 
