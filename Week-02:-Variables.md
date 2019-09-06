@@ -28,7 +28,7 @@ A guide on interactivity in Processing, you can ignore the keyboard parts for no
 
 The main difference between Processing and P5.js for this week is that Java (Processing) is a strongly typed language, and Javascript (P5.js) is not. This means that when you create a variable in Processing, you need to explicitly say what type of variable you are creating - an integer, float, char, String, boolean, etc. In P5.js all you need to say is that you're creating a variable and then assign the value, and Javascript will figure out itself how to store that data in memory.
 
-### Processing types:
+#### Processing types:
  
 * [integer](https://processing.org/reference/int.html)
 * [float](https://processing.org/reference/float.html)
@@ -38,7 +38,7 @@ The main difference between Processing and P5.js for this week is that Java (Pro
 
 Notice that `String` has a capital "S". This indicates that this data type is a little different than the others. Keep this in mind for later and we'll find out why in a couple of weeks.
 
-### P5.js types:
+#### P5.js types:
 
 * [var or let](https://p5js.org/examples/data-variables.html)
 * [variable scope](https://p5js.org/examples/data-variable-scope.html)
