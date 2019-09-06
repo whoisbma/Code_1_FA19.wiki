@@ -58,11 +58,11 @@ Read chapter 2 of FORM + CODE and post a short (~100 word) reading response to t
 Check out the example I added found here: [https://github.com/whoisbma/Code_1_FA19/blob/master/w02_data/w02g_hw_example/w02g_hw_example.pde](https://github.com/whoisbma/Code_1_FA19/blob/master/w02_data/w02g_hw_example/w02g_hw_example.pde)
 Make sure you can follow what's going on. Ask questions on the help board or go back and review the reference if you see anything you don't understand.
 
-Once you've read through that code, create your own interactive, parameterized scene. Your scene should:
+Once you've read through that code, create your own interactive, parameterized scene. Like the example, your scene should:
 
-* draw a scene with Processing's drawing functions
-* store data pertinent to your drawing functions in named variables
-* change the value of variables based on mouse or other input
+* draw a scene with Processing's drawing functions _(the example uses ellipses, arcs, lines and more)_
+* store data pertinent to your drawing functions in named variables _(the example uses variables like faceX and faceY to store x and y coordinate)_
+* change the value of variables based on mouse or other input _(the example uses the mousePressed() event to change some variables used for drawing size and color)_
 
 The scene doesn't strictly need to be obviously representational like the example, but it shouldn't look just random. Keep going with some algorithmic art references as a starting point. Check out artist [Vera Molnar](https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r) for some new ideas. Otherwise, think about doing a character, a landscape, a still life, or something abstract.
 
