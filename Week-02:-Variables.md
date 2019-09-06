@@ -36,8 +36,17 @@ Processing types:
 * [char](https://processing.org/reference/char.html)
 * [String](https://processing.org/reference/String.html)
 
-## Resources
+Notice that `String` has a capital "S". This indicates that this data type is a little different than the others. Keep this in mind for later and we'll find out why in a couple of weeks.
+
+P5.js types
+
+* [var or let](https://p5js.org/examples/data-variables.html)
+* [variable scope](https://p5js.org/examples/data-variable-scope.html)
+
+`var` and `let` aren't interchangeable, but it's fine to use either right now.
 
 ## Examples
+
+In-class sketches provided by Jon Beilin are up here: [https://github.com/whoisbma/Code_1_FA19/tree/master/w02_data](https://github.com/whoisbma/Code_1_FA19/tree/master/w02_data)
 
 ## Homework
