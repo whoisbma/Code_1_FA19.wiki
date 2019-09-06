@@ -66,12 +66,14 @@ Once you've read through that code, create your own interactive, parameterized s
 
 The scene doesn't strictly need to be obviously representational like the example, but it shouldn't look just random. Keep going with some algorithmic art references as a starting point. Check out artist [Vera Molnar](https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r) for some new ideas. Otherwise, think about doing a character, a landscape, a still life, or something abstract.
 
-Some words about Vera Molnar from Zach Lieberman: [https://twitter.com/zachlieberman/status/1169746686958174208](https://twitter.com/zachlieberman/status/1169746686958174208)
+Use either Processing or P5.js again and paste your code directly into Canvas again.
+
+------
+
+Some Vera Molnar works from this tweet by Zach Lieberman: [https://twitter.com/zachlieberman/status/1169746686958174208](https://twitter.com/zachlieberman/status/1169746686958174208)
 
 ![](https://github.com/whoisbma/Code_1_FA19/blob/master/assets/w2/vm1.jpeg?raw=true)
 
 ![](https://github.com/whoisbma/Code_1_FA19/blob/master/assets/w2/vm2.jpeg?raw=true)
 
 ![](https://github.com/whoisbma/Code_1_FA19/blob/master/assets/w2/vm3.jpeg?raw=true)
-
-Use either Processing or P5.js again or 
