@@ -49,4 +49,19 @@ Notice that `String` has a capital "S". This indicates that this data type is a 
 
 In-class sketches provided by Jon Beilin are up here: [https://github.com/whoisbma/Code_1_FA19/tree/master/w02_data](https://github.com/whoisbma/Code_1_FA19/tree/master/w02_data)
 
+## Reading
+
+Read chapter 2 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page. 
+
 ## Homework
+
+Check out the example I added found here: [https://github.com/whoisbma/Code_1_FA19/blob/master/w02_data/w02g_hw_example/w02g_hw_example.pde](https://github.com/whoisbma/Code_1_FA19/blob/master/w02_data/w02g_hw_example/w02g_hw_example.pde)
+Make sure you can follow what's going on. Ask questions on the help board or go back and review the reference if you see anything you don't understand.
+
+Once you've read through that code, create your own interactive, parameterized scene. Your scene should:
+
+* draw a scene with Processing's drawing functions
+* store data pertinent to your drawing functions in named variables
+* change the value of variables based on mouse or other input
+
+The scene doesn't strictly need to be obviously representational like the example, but it shouldn't look just random. Keep going with some algorithmic art references as a starting point. Check out artist [Vera Molnar](https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r) for some new ideas.
