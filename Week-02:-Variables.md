@@ -14,7 +14,7 @@
 
 ## Review
 
-
+Jon Beilin taught this class. Thanks, [Jon Beilin](https://www.jonbeilin.com/).
 
 ## Resources
 
