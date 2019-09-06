@@ -1,4 +1,4 @@
-## Topics:
+## Topics
 
 * Class intro, syllabus, expectations
 * What is code, what is programming?
@@ -49,7 +49,7 @@ The differences between Processing and P5.js that we've covered so far include t
 
 Other than that, everything is so far exactly the same. 
 
-## Resources 
+## Resources
 
 * [Some excellent long form reading on the question of what is code exactly](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
 * [A collection of interesting projects made with Processing](https://processing.org/exhibition/)
