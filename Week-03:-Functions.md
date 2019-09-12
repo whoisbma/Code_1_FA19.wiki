@@ -85,5 +85,6 @@ This function has two arguments and it returns their sum. Notice that in Process
 ## Reading
 
 ## Homework
-
-Using map() and random() with functions
+- button example
+- function for drawing encapsulation
+- using map() and random() with functions
