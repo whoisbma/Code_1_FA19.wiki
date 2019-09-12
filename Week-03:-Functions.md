@@ -23,7 +23,8 @@ Functions have three important features, whether in Processing or P5.js:
 void doNothing() {
 
 }
-
+```
+```
 // in P5.js:
 function doNothing() {
 
@@ -38,13 +39,14 @@ void doSideEffects() {
   int num = 10;
   println("this function prints some text and creates a variable num with value " + 10);
 }
-
+```
+```
 // in P5.js:
 function doSideEffects() {
   var num = 10;
   console.log("same as above, for P5.js");
 }
-//
+```
 
 ## Examples
 
