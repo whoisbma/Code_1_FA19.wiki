@@ -14,7 +14,7 @@
 Just as creating variables can help prevent us from needing to hard-code values all over our application, writing functions can also help us avoid repeating writing the same code, by _encapsulating_ a piece of code that we want to re-use.
 
 ```
-returnType functionName() {
+_returnType_ functionName() {
   // function behavior goes here
   // return a value of type returnType, if not null
 }
