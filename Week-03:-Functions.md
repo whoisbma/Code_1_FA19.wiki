@@ -12,9 +12,9 @@
 ## Review
 
 > What do we want?
-> To write less code!
+> "To write less code!"
 > When do we want it?
-> Now!
+> "Now!"
 
 ## Examples
 
