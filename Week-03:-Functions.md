@@ -37,7 +37,7 @@ This is a valid but useless function, it has a name, no arguments, no return val
 // in Processing:
 void doSideEffects() {
   int num = 10;
-  println("this function prints some text and creates a variable num with value " + 10);
+  println("this function creates an integer with value " + 10);
 }
 ```
 ```
@@ -47,6 +47,38 @@ function doSideEffects() {
   console.log("same as above, for P5.js");
 }
 ```
+
+This function only has side effects - it takes no arguments and returns no value.
+
+```
+// in Processing:
+void printSomeNums(int a, int b, int c) {
+  println(a + " " + b + " " + c);
+}
+```
+```
+// in P5.js:
+function printSomeNums(a, b, c) {
+  console.log(a + " " + b + " " + c);
+}
+``` 
+
+This function takes three arguments - three integers in Processing, and three vars with implicit type in P5.js. This means that if you call printSomeNums in Processing and pass in floats or other variables, Processing will complain. However, P5.js will accept anything in the function, because type is inferred by the system. This means the function may not behave the way you want it to. This may or may not be better than having it not work at all, depending on your programming style and what you're trying to do.
+
+```
+// in Processing:
+float addTwoNumbers(float n1, float n2) {
+  return n1 + n2;
+}
+```
+```
+// in P5.js:
+function addTwoNumbers(n1, n2) {
+  return n1 + n2;
+}
+```
+
+This function has two arguments and it returns their sum. Notice that in Processing you have to replace `void` with the return type, which is a float here. In P5.js, all you need to do is add the return line inside the code, you don't have to change anything else.
 
 ## Examples
 
