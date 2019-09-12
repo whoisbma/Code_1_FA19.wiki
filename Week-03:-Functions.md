@@ -63,7 +63,7 @@ function printSomeNums(a, b, c) {
 }
 ``` 
 
-This function takes three arguments - three integers in Processing, and three vars with implicit type in P5.js. This means that if you call printSomeNums in Processing and pass in floats or other variables, Processing will complain. However, P5.js will accept anything in the function, because type is inferred by the system. This means the function may not behave the way you want it to. This may or may not be better than having it not work at all, depending on your programming style and what you're trying to do.
+This function takes three arguments - three integers in Processing, and three vars with implicit type in P5.js. This means that if you call printSomeNums in Processing and pass in floats or other variables, Processing won't run your code. However, P5.js will accept anything in the function, because type is inferred by the system. This means the function may not behave the way you want it to. This may or may not be better than having it not work at all, depending on your programming style and what you're trying to do.
 
 ```
 // in Processing:
