@@ -11,10 +11,14 @@
 
 ## Review
 
-> What do we want?
-> "To write less code!"
-> When do we want it?
-> "Now!"
+Just as creating variables can help prevent us from needing to hard-code values all over our application, writing functions can also help us avoid repeating writing the same code, by _encapsulating_ a piece of code that we want to re-use.
+
+```
+returnType functionName() {
+  // function behavior goes here
+  // return a value of type returnType, if not null
+}
+```
 
 ## Examples
 
