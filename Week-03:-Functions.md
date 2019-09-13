@@ -139,6 +139,8 @@ An example in class used the metaphor of a light switch in some code, by drawing
 
 ## Reading
 
+Read chapter 3 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
+
 ## Homework
 - button example
 - function for drawing encapsulation
