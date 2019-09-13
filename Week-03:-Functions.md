@@ -164,7 +164,6 @@ If you have any trouble with this submission, let me know, because we didn't go 
 
 For the two programs, do the following:
  
-1. Look at the examples [w03b_arguments](https://github.com/whoisbma/Code_1_FA19/blob/master/w03_functions/w03b_arguments/w03b_arguments.pde) and [w03c_arguments_2](https://github.com/whoisbma/Code_1_FA19/blob/master/w03_functions/w03c_arguments_2/w03c_arguments_2.pde). Use 
-2. use the button example to do something fun
-3. function for drawing encapsulation
-using map() and random() with functions
+1. Look at the examples [w03b_arguments](https://github.com/whoisbma/Code_1_FA19/blob/master/w03_functions/w03b_arguments/w03b_arguments.pde) and [w03c_arguments_2](https://github.com/whoisbma/Code_1_FA19/blob/master/w03_functions/w03c_arguments_2/w03c_arguments_2.pde). See how the face program from last week has now been encapsulated so that it can be given x and y arguments and redrawn as many times as the client would like. Do something similar - create your own collection of drawing functions and encapsulate it into a function that can be repeated. Experiment with different kinds of function signatures and arguments to allow the user to have as much control over the function as you see fit.
+2. See the button examples from class [here](https://github.com/whoisbma/Code_1_FA19/blob/master/w03_functions/w03e_button1/w03e_button1.pde) and [here](https://github.com/whoisbma/Code_1_FA19/blob/master/w03_functions/w03f_button2/w03f_button2.pde) - use them as the foundation to make some kind of user interface. Make multiple buttons that maintain state to create different kinds of behavior in your sketch - changing colors of drawings, changing animations, whatever you can think of.
+
