@@ -131,6 +131,10 @@ var num = 10; // num is 10
 var numIsTen = num == 10; // numIsTen is 'true'.
 ```
 
+### Designing Programs
+
+An example in class used the metaphor of a light switch in some code, by drawing a circle "button" that changed the background color when clicked on. We did this two different ways - one by storing a variable that we used to pass to the `background()` function, and one by storing a boolean that stored the "state" of the button (i.e. on or off, true or false), then checking its value in order to draw different background colors. This is just a small taste of the kinds of software design decisions you'll be making when writing programs, and the most important thing to remember is that there are endless numbers of ways to accomplish something - the way you choose should be something that helps you the programmer reason about and work with whatever you're doing effectively.
+
 ## Examples
 
 ## Reading
