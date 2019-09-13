@@ -113,6 +113,21 @@ void fill(float r, float g, float b, float a) {
 }
 ```
 
+#### Equality vs. Assignment Operators
+
+We're a little ahead of schedule here, but since we've been doing some basic conditionals in class, it's important to recognize the difference between the two operators that use the equal sign. 
+
+```
+// Processing:
+int num = 10; // this assigns the value of 10 to the variable 'num'
+num == 10; // this will not assign anything, 
+// but it will resolve to a boolean 'true', because 
+// 'num' and 10 represent the same value. it could 
+// be assigned like this:
+boolean numIsTen = num == 10; // now numIsTen will be 'true'.
+
+```
+
 ## Examples
 
 ## Reading
