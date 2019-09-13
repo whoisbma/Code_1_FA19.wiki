@@ -144,6 +144,8 @@ Go over these videos if you're feeling at all confused about defining and using 
 * [Daniel Shiffman P5.js functions video 2](https://youtu.be/zkc417YapfE)
 * [Daniel Shiffman P5.js functions video 3](https://youtu.be/qRnUBiTJ66Y)
 
+This material isn't necessary for the class but for anyone that wants to review counting systems and binary, check this out: [https://youtu.be/L2zsmYaI5ww](https://youtu.be/L2zsmYaI5ww) - it also has the conversion trick that T showed us at the end of class.
+
 ## Examples
 
 Example code is contained here, with some stuff from class and more: [https://github.com/whoisbma/Code_1_FA19/tree/master/w03_functions](https://github.com/whoisbma/Code_1_FA19/tree/master/w03_functions)
