@@ -1,4 +1,4 @@
-## Topics: 
+## Topics
 
 * What is a function? Why use them?
 * Processing/P5js functions vs. user-defined functions
@@ -12,6 +12,8 @@
 ## Review
 
 Just as creating variables can help prevent us from needing to hard-code values all over our application, writing functions can also help us avoid repeating writing the same code, by _encapsulating_ a piece of code that we want to re-use.
+
+### Defining Functions
 
 Functions have three important features, whether in Processing or P5.js:
 1. a name
