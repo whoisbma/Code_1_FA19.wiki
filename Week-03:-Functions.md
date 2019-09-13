@@ -153,6 +153,18 @@ Example code is contained here, with some stuff from class and more: [https://gi
 Read chapter 3 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
 
 ## Homework
-- button example
-- function for drawing encapsulation
-- using map() and random() with functions
+
+There are **two** separate programs due this time for homework! This time, instead of copying the code directly into the canvas submission field, I want you to upload each file to the page. 
+
+In Processing its easy, just grab the .pde file from your computer to upload. 
+
+In P5.js, you'll need to create an account on the P5.js web editor which should then allow you to save .js files to your computer by entering the "File" menu on the top left and then pressing "Download". You can then post the code inside the zip folder called "sketch.js" to canvas. Alternatively, use the "Share" button and post the "Edit" url to canvas. Either way is fine. 
+
+If you have any trouble with this submission, let me know, because we didn't go over it in class. 
+
+For the two programs, do the following:
+ 
+1. Look at the examples [w03b_arguments](https://github.com/whoisbma/Code_1_FA19/blob/master/w03_functions/w03b_arguments/w03b_arguments.pde) and [w03c_arguments_2](https://github.com/whoisbma/Code_1_FA19/blob/master/w03_functions/w03c_arguments_2/w03c_arguments_2.pde). Use 
+2. use the button example to do something fun
+3. function for drawing encapsulation
+using map() and random() with functions
