@@ -124,8 +124,11 @@ num == 10; // this will not assign anything,
 // but it will resolve to a boolean 'true', because 
 // 'num' and 10 represent the same value. it could 
 // be assigned like this:
-boolean numIsTen = num == 10; // now numIsTen will be 'true'.
+boolean numIsTen = num == 10; // now numIsTen will be set to 'true'.
 
+// P5.js - same idea:
+var num = 10; // num is 10
+var numIsTen = num == 10; // numIsTen is 'true'.
 ```
 
 ## Examples
