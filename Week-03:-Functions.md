@@ -6,7 +6,7 @@
 * Return values
 * Function scope
 * Function overloading
-* dist()
+* dist() - [Processing](https://processing.org/reference/dist_.html), [P5.js](https://p5js.org/reference/#/p5/dist)
 * Binary, hexadecimal
 
 ## Review
@@ -134,6 +134,15 @@ var numIsTen = num == 10; // numIsTen is 'true'.
 ### Designing Programs
 
 An example in class used the metaphor of a light switch in some code, by drawing a circle "button" that changed the background color when clicked on. We did this two different ways - one by storing a variable that we used to pass to the `background()` function, and one by storing a boolean that stored the "state" of the button (i.e. on or off, true or false), then checking its value in order to draw different background colors. This is just a small taste of the kinds of software design decisions you'll be making when writing programs, and the most important thing to remember is that there are endless numbers of ways to accomplish something - the way you choose should be something that helps you the programmer reason about and work with whatever you're doing effectively.
+
+## Reference
+
+Go over these videos if you're feeling at all confused about defining and using functions:
+
+* [Daniel Shiffman Processing functions video](https://youtu.be/zBo2D3Myo6Q)
+* [Daniel Shiffman P5.js functions video 1](https://youtu.be/wRHAitGzBrg)
+* [Daniel Shiffman P5.js functions video 2](https://youtu.be/zkc417YapfE)
+* [Daniel Shiffman P5.js functions video 3](https://youtu.be/qRnUBiTJ66Y)
 
 ## Examples
 
