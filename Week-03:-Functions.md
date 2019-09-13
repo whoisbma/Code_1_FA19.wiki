@@ -82,6 +82,37 @@ function addTwoNumbers(n1, n2) {
 
 This function has two arguments and it returns their sum. Notice that in Processing you have to replace `void` with the return type, which is a float here. In P5.js, all you need to do is add the return line inside the code, you don't have to change anything else.
 
+### Function Overloading
+
+In both Processing and P5.js, you can create multiple function definitions with the same name, provided that they each have a different function signature. This will most often mean a different number of arguments. This is how Processing/P5.js functions that expect a color value can accept different numbers of arguments to do different things:
+
+```
+fill(255); // fill white
+fill(255, 50); // fill white with alpha 50
+fill(255, 0, 255); // fill magenta
+fill(0, 255, 0, 150); // fill green with alpha 150
+```
+
+In Processing these would be defined in a way that might look something like this:
+
+```
+void fill(float greyscale) {
+  // do processing stuff to change the fill
+}
+
+void fill(float greyscale, float alpha) {
+  // do processing stuff to change the fill
+}
+
+void fill(float r, float g, float b) {
+  // do processing stuff to change the fill
+}
+
+void fill(float r, float g, float b, float a) {
+  // do processing stuff to change the fill
+}
+```
+
 ## Examples
 
 ## Reading
