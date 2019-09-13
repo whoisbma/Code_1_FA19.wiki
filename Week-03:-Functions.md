@@ -146,6 +146,8 @@ Go over these videos if you're feeling at all confused about defining and using 
 
 ## Examples
 
+Example code is contained here, with some stuff from class and more: [https://github.com/whoisbma/Code_1_FA19/tree/master/w03_functions](https://github.com/whoisbma/Code_1_FA19/tree/master/w03_functions)
+
 ## Reading
 
 Read chapter 3 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
