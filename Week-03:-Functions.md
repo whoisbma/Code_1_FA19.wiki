@@ -162,7 +162,7 @@ In Processing its easy, just grab the .pde file from your computer to upload.
 
 In P5.js, you'll need to create an account on the P5.js web editor which should then allow you to save .js files to your computer by entering the "File" menu on the top left and then pressing "Download". You can then post the code inside the zip folder called "sketch.js" to canvas. Alternatively, use the "Share" button and post the "Edit" url to canvas. Either way is fine. 
 
-If you have any trouble with this submission, let me know, because we didn't go over it in class. 
+If you have any trouble with submitting the homework in this way, let me know, because we didn't go over it in class. 
 
 For the two programs, do the following:
  
