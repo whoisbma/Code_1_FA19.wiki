@@ -54,9 +54,9 @@ P5.js:
 * Introduction to Conditional Statements - [https://youtu.be/1Osb_iGDdjk](https://youtu.be/1Osb_iGDdjk)
 * The Bouncing Ball - [https://youtu.be/LO3Awjn_gyU](https://youtu.be/LO3Awjn_gyU)
 * Else and Else if, AND and OR - [https://youtu.be/r2S7j54I68c](https://youtu.be/r2S7j54I68c)
-* [https://youtu.be/o9sgjuh-CBM](https://youtu.be/o9sgjuh-CBM)
-* [https://youtu.be/pkHZTWOoTLM](https://youtu.be/pkHZTWOoTLM)
-* [https://youtu.be/IVMvq9rd8dA](https://youtu.be/IVMvq9rd8dA)
+* Transformations Pt.1 (Translate, Rotate, Push/Pop) - [https://youtu.be/o9sgjuh-CBM](https://youtu.be/o9sgjuh-CBM)
+* Transformations Pt.2 (Scale) - [https://youtu.be/pkHZTWOoTLM](https://youtu.be/pkHZTWOoTLM)
+* Transformations Pt.3 - [https://youtu.be/IVMvq9rd8dA](https://youtu.be/IVMvq9rd8dA)
 
 Processing:
 * [https://youtu.be/wsI6N9hfW7E](https://youtu.be/wsI6N9hfW7E)
