@@ -2,7 +2,7 @@
 
 * Canvas [translation](https://processing.org/reference/translate_.html), [rotation](https://processing.org/reference/rotate_.html), [scaling](https://processing.org/reference/scale_.html), [pushMatrix](https://processing.org/reference/pushMatrix_.html) and [popMatrix](https://processing.org/reference/popMatrix_.html)
 * [Drawing graphics with matrix transform operations](https://processing.org/tutorials/transform2d/)
-* [Boolean values](https://processing.org/reference/boolean.html) and logic (true and false)
+* [Boolean values](https://processing.org/reference/boolean.html) and expressions (true and false)
 * Conditional expressions with [if statements](https://processing.org/reference/if.html)
 * Logical operators
   * [! (logical NOT)](https://processing.org/reference/logicalNOT.html)
@@ -23,32 +23,10 @@
 
 ## Review
 
-coordinate system matrix operations: 
-translate
-rotate
-scale
-
-frameCount
-
-radians() --> takes an angle as a float, returns a radian angle value 
-rotate(TWO_PI);
-rotate(radians(360));
-rotate(degrees(TWO_PI));
-
-if 
-else 
-else if
-
-boolean a = true;
-boolean b = false;
-
-if (false) {
-// then...
-}
 
 ## Reference
 
-Dan Shiffman videos on conditionals and booleans, there are more in P5.js but its the same idea:
+Dan Shiffman videos on conditionals and booleans, there are more in P5.js but it's the same idea. Please review if you're feeling unsure about the key material.
  
 P5.js:
 * Introduction to Conditional Statements - [https://youtu.be/1Osb_iGDdjk](https://youtu.be/1Osb_iGDdjk)
@@ -59,11 +37,11 @@ P5.js:
 * Transformations Pt.3 - [https://youtu.be/IVMvq9rd8dA](https://youtu.be/IVMvq9rd8dA)
 
 Processing:
-* [https://youtu.be/wsI6N9hfW7E](https://youtu.be/wsI6N9hfW7E)
-* [https://youtu.be/mVq7Ms01RjA](https://youtu.be/mVq7Ms01RjA)
-* [https://youtu.be/9857701OsDE](https://youtu.be/9857701OsDE)
-* [https://youtu.be/_NJqfZUQ3i4](https://youtu.be/_NJqfZUQ3i4)
-* [https://youtu.be/YIKRXl3wH8Y](https://youtu.be/YIKRXl3wH8Y)
+* Boolean Expressions - [https://youtu.be/wsI6N9hfW7E](https://youtu.be/wsI6N9hfW7E)
+* If, Else If, Else - [https://youtu.be/mVq7Ms01RjA](https://youtu.be/mVq7Ms01RjA)
+* Logical Operators: AND, OR - [https://youtu.be/9857701OsDE](https://youtu.be/9857701OsDE)
+* Boolean Variables - [https://youtu.be/_NJqfZUQ3i4](https://youtu.be/_NJqfZUQ3i4)
+* The Bouncing Ball - [https://youtu.be/YIKRXl3wH8Y](https://youtu.be/YIKRXl3wH8Y)
 
 ## Examples
 
