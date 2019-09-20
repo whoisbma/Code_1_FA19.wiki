@@ -23,8 +23,6 @@
 
 ## Review
 
-These are just a couple of quick notes for your reference.
-
 #### Coordinate System Translation
 
 * `translate(x, y)` moves the whole coordinate system. x, y becomes the new 0, 0.
