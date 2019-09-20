@@ -23,7 +23,7 @@
 
 ## Review
 
-#### Coordinate System Translation
+#### Coordinate System Transformation
 
 * `translate(x, y)` moves the whole coordinate system. x, y becomes the new 0, 0.
 * `scale(n)` scales up/down the coordinate system. 1 is default.
