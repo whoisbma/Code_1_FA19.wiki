@@ -19,6 +19,8 @@
 * Using dist(), map(), random() with conditionals and matrix transformations
 * Making a simple game with everything we've done so far
 
+(Find the p5.js versions on [https://p5js.org/reference/](https://p5js.org/reference/), they're the same.)
+
 ## Review
 
 coordinate system matrix operations: 
