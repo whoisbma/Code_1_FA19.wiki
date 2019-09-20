@@ -16,7 +16,7 @@
   * [\> (greater than)](https://processing.org/reference/greaterthan.html)
   * [\>= (greater than or equal to)](https://processing.org/reference/greaterthanorequalto.html)
 * Time functions (e.g. making timers and drawing clocks) - [millis()](https://processing.org/reference/millis_.html), [second()](https://processing.org/reference/second_.html), [minute()](https://processing.org/reference/minute_.html), [hour()](https://processing.org/reference/hour_.html)
-* Using dist(), map(), random() with conditionals and matrix transformations
+* Using [dist()](https://processing.org/reference/dist_.html), [map()](https://processing.org/reference/map_.html), [random()](https://processing.org/reference/random_.html) with conditionals and matrix transformations
 * Making a simple game with everything we've done so far
 
 (Find the p5.js versions on [https://p5js.org/reference/](https://p5js.org/reference/), they're the same.)
