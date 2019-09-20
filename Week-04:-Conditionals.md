@@ -96,5 +96,9 @@ Read chapter 4 of FORM + CODE and post a short (~100 word) reading response to t
 
 ## Homework
 
+There are _THREE_ code sketches due for next class. Review the example Processing sketches and submit the sketches on canvas the same way as [last week](https://github.com/whoisbma/Code_1_FA19/wiki/Week-03:-Functions). If you're still having problems, let me know.
 
+1. Look at the examples that create different kinds of visual patterns, [here](https://github.com/whoisbma/Code_1_FA19/blob/master/w04_conditionals/w04f_simplePattern/w04f_simplePattern.pde) and [here](https://github.com/whoisbma/Code_1_FA19/blob/master/w04_conditionals/w04g_matrixPattern/w04g_matrixPattern.pde). Also, recall that the [bouncing ball](https://github.com/whoisbma/Code_1_FA19/blob/master/w04_conditionals/w04j_bouncingBall/w04j_bouncingBall.pde) code we did was very easily converted to something that generated visual patterns instead of simulating physical behavior. For your first sketch, create your own conditional and/or matrix transformation based pattern generator. Use `map()`, `dist()`, and `random()` to create dynamic effects based on different values and parameters. Try using `saveFrame()` to save a screenshot if you like it.
+2.
+3.
 
