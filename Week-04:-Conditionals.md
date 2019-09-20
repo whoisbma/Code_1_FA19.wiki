@@ -3,7 +3,7 @@
 * Boolean logic, conditional expressions, logical operators
 * Using functions and variables with conditionals
 * Canvas [translation](https://processing.org/reference/translate_.html), [rotation](https://processing.org/reference/rotate_.html), [scaling](https://processing.org/reference/scale_.html), [pushMatrix](https://processing.org/reference/pushMatrix_.html) and [popMatrix](https://processing.org/reference/popMatrix_.html)
-* Drawing graphics with independent matrix operations
+* [Drawing graphics with matrix transform operations](https://processing.org/tutorials/transform2d/)
 * Time functions with conditionals (i.e. making timers)
 * Drawing graphics with logical/conditional operations
 * Using logical/conditional operations with keyboard input
