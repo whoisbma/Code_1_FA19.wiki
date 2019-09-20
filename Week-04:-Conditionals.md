@@ -35,9 +35,9 @@ These are just a couple of quick notes for your reference.
 
 #### Conditionals
 
-* if (checks a condition), 
-* else if (checks a subsequent condition - can have as many as you like), 
-* else (if no conditions are met)
+* `if (condition) {}` (checks a condition), 
+* `else if {}` (checks a subsequent condition after `if` - can have as many as you like), 
+* `else {}` (if no `if` conditions are met)
 
 A simple example and how it might look in code:
 
