@@ -28,6 +28,8 @@ These are just a couple of quick notes for your reference.
 #### Coordinate System Translation
 
 * `translate(x, y)` moves the whole coordinate system. x, y becomes the new 0, 0.
+* `scale(n)` scales up/down the coordinate system. 1 is default.
+* `rotate(t)` rotates the coordinate system around its origin (0,0). it takes an angle value in radians (PI based), which can be converted from degrees with `radians()`
 * `pushMatrix()` - telling computer to remember the current coordinate translation. 
 * `popMatrix()` - restores the last remembered coordinate translation (every pushMatrix needs a corresponding popMatrix and you can 'nest' matrix pushes and pops inside one another)
 
