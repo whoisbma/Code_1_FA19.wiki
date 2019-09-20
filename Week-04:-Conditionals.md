@@ -50,7 +50,8 @@ if (false) {
 
 ## Examples
 
-Example code is contained here, with some stuff from class and more: [https://github.com/whoisbma/Code_1_FA19/tree/master/w04_conditionals](https://github.com/whoisbma/Code_1_FA19/tree/master/w04_conditionals)
+Example code is contained here, code from class has been elaborated on. [https://github.com/whoisbma/Code_1_FA19/tree/master/w04_conditionals](https://github.com/whoisbma/Code_1_FA19/tree/master/w04_conditionals)
+Try to make sure you go through everything.
 
 ## Reading
 
