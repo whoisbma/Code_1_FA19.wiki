@@ -23,6 +23,38 @@
 
 ## Review
 
+* if (checks a condition), 
+* else if (checks a subsequent condition - can have as many as you like), 
+* else (if no conditions are met)
+
+A simple example and how it might look in code:
+
+```
+// question: should i take an umbrella to work today?
+// - if its raining, i should take an umbrella.
+// - or, if it looks cloudy, i should an umbrella.
+// - otherwise, don't take an umbrella. 
+
+if (isRaining == true || looksCloudy == true) {
+  takeUmbrella();
+  goToWork();
+} else {
+  goToWork();
+}
+```
+
+* `=` assignment operator
+* `==` comparison operator
+* `!=` not equals
+* `!` not
+* `>` greater than
+* `<` less than
+* `>=` greater than or equal to
+* `<=` less than or equal to
+* `&&` AND operator 
+* `||` OR operator
+
+Note - `if (isRaining)` is the same as `if (isRaining == true)` and `if (!isRaining)` is the same as `if (isRaining != true)`
 
 ## Reference
 
