@@ -50,7 +50,11 @@ if (false) {
 
 ## Examples
 
+Example code is contained here, with some stuff from class and more: [https://github.com/whoisbma/Code_1_FA19/tree/master/w04_conditionals](https://github.com/whoisbma/Code_1_FA19/tree/master/w04_conditionals)
+
 ## Reading
+
+Read chapter 4 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
 
 ## Homework
 
