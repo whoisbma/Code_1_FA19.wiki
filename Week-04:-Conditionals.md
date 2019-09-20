@@ -48,6 +48,23 @@ if (false) {
 
 ## Reference
 
+Dan Shiffman videos on conditionals and booleans, there are more in P5.js but its the same idea:
+ 
+P5.js:
+* [https://youtu.be/1Osb_iGDdjk](https://youtu.be/1Osb_iGDdjk)
+* [https://youtu.be/LO3Awjn_gyU](https://youtu.be/LO3Awjn_gyU)
+* [https://youtu.be/r2S7j54I68c](https://youtu.be/r2S7j54I68c)
+* [https://youtu.be/o9sgjuh-CBM](https://youtu.be/o9sgjuh-CBM)
+* [https://youtu.be/pkHZTWOoTLM](https://youtu.be/pkHZTWOoTLM)
+* [https://youtu.be/IVMvq9rd8dA](https://youtu.be/IVMvq9rd8dA)
+
+Processing:
+* [https://youtu.be/wsI6N9hfW7E](https://youtu.be/wsI6N9hfW7E)
+* [https://youtu.be/mVq7Ms01RjA](https://youtu.be/mVq7Ms01RjA)
+* [https://youtu.be/9857701OsDE](https://youtu.be/9857701OsDE)
+* [https://youtu.be/_NJqfZUQ3i4](https://youtu.be/_NJqfZUQ3i4)
+* [https://youtu.be/YIKRXl3wH8Y](https://youtu.be/YIKRXl3wH8Y)
+
 ## Examples
 
 Example code is contained here, code from class has been elaborated on. [https://github.com/whoisbma/Code_1_FA19/tree/master/w04_conditionals](https://github.com/whoisbma/Code_1_FA19/tree/master/w04_conditionals)
