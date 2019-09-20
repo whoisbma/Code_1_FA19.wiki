@@ -23,6 +23,14 @@
 
 ## Review
 
+#### Coordinate System Translation
+
+* `translate(x, y)` moves the whole coordinate system. x, y becomes the new 0, 0.
+* `pushMatrix()` - telling computer to remember the current coordinate translation. 
+* `popMatrix()` - restores the last remembered coordinate translation (every pushMatrix needs a corresponding popMatrix and you can 'nest' matrix pushes and pops inside one another)
+
+#### Conditionals
+
 * if (checks a condition), 
 * else if (checks a subsequent condition - can have as many as you like), 
 * else (if no conditions are met)
