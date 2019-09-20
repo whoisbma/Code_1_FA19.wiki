@@ -5,16 +5,16 @@
 * Boolean values and logic (true and false)
 * Conditional expressions (expressions that resolve to a boolean)
 * Logical operators
-  * ! (logical NOT)
-  * && (logical AND)
-  * || (logical OR)
+  * [! (logical NOT)](https://processing.org/reference/logicalNOT.html)
+  * [&& (logical AND)](https://processing.org/reference/logicalAND.html)
+  * [|| (logical OR)](https://processing.org/reference/logicalOR.html)
 * Relational operators
-  * != (inequality)
-  * < (less than)
-  * <= (less than or equal to)
-  * == (equality)
-  * \> (greater than)
-  * \>= (greater than or equal to)
+  * [!= (inequality)](https://processing.org/reference/inequality.html)
+  * [< (less than)](https://processing.org/reference/lessthan.html)
+  * [<= (less than or equal to)](https://processing.org/reference/lessthanorequalto.html)
+  * [== (equality)](https://processing.org/reference/equality.html)
+  * [\> (greater than)](https://processing.org/reference/greaterthan.html)
+  * [\>= (greater than or equal to)](https://processing.org/reference/greaterthanorequalto.html)
 * Time functions (e.g. making timers and drawing clocks) - [millis()](https://processing.org/reference/millis_.html), [second()](https://processing.org/reference/second_.html), [minute()](https://processing.org/reference/minute_.html), [hour()](https://processing.org/reference/hour_.html)
 * Using dist(), map(), random() with conditionals and matrix transformations
 * Making a simple game with everything we've done so far
