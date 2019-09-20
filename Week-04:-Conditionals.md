@@ -25,10 +25,10 @@
 
 #### Coordinate System Transformation
 
-* `translate(x, y)` moves the whole coordinate system. x, y becomes the new 0, 0.
-* `scale(n)` scales up/down the coordinate system. 1 is default.
+* `translate(x, y)` moves the whole coordinate system. x, y becomes the new 0, 0
+* `scale(n)` scales up/down the coordinate system. 1 is default
 * `rotate(t)` rotates the coordinate system around its origin (0,0). it takes an angle value in radians (PI based), which can be converted from degrees with `radians()`
-* `pushMatrix()` - push the current coordinate transformation onto the stack. 
+* `pushMatrix()` - push the current coordinate transformation onto the stack
 * `popMatrix()` - pops the last remembered coordinate transformation off the stack (every pushMatrix needs a corresponding popMatrix and you can 'nest' matrix pushes and pops inside one another)
 
 #### Conditionals
