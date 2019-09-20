@@ -2,8 +2,8 @@
 
 * Canvas [translation](https://processing.org/reference/translate_.html), [rotation](https://processing.org/reference/rotate_.html), [scaling](https://processing.org/reference/scale_.html), [pushMatrix](https://processing.org/reference/pushMatrix_.html) and [popMatrix](https://processing.org/reference/popMatrix_.html)
 * [Drawing graphics with matrix transform operations](https://processing.org/tutorials/transform2d/)
-* Boolean values and logic (true and false)
-* Conditional expressions (expressions that resolve to a boolean)
+* [Boolean values](https://processing.org/reference/boolean.html) and logic (true and false)
+* Conditional expressions with [if statements](https://processing.org/reference/if.html)
 * Logical operators
   * [! (logical NOT)](https://processing.org/reference/logicalNOT.html)
   * [&& (logical AND)](https://processing.org/reference/logicalAND.html)
