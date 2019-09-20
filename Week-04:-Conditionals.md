@@ -55,17 +55,6 @@ if (isRaining == true || looksCloudy == true) {
 }
 ```
 
-* `=` assignment operator
-* `==` comparison operator
-* `!=` not equals
-* `!` not
-* `>` greater than
-* `<` less than
-* `>=` greater than or equal to
-* `<=` less than or equal to
-* `&&` AND operator 
-* `||` OR operator
-
 Note - `if (isRaining)` is the same as `if (isRaining == true)` and `if (!isRaining)` is the same as `if (isRaining != true)`
 
 ## Reference
