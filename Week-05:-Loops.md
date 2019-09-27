@@ -32,7 +32,7 @@ while (true) {
 }
 ```
 
-This means that you will need to carefully control the execution of your loop with, usually, an iterating variable.
+This means that you will need to carefully control the execution of your loop with an iterating variable (usually).
 
 ```
 int i = 0;
