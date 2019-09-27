@@ -115,3 +115,9 @@ Code from class and more is up here, please review carefully: [https://github.co
 Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
 
 ## Homework
+
+There are _THREE_ homework submissions due this week, but only the first two are code. Post the code to canvas and the third item you can just paste the text directly in. Let me know if any of this is unclear or if you get stuck.
+
+1. Like last week, make a pattern generator, this time using our new tools of loops and sin and cos. Also, use key presses to change the output of the pattern somehow. Just experiment - try things like having key presses change the value of variables that change the loop values, affect the values passed into sin and cos, and values going into drawing functions. Maybe use arrow keys to move the patterns around, or press number keys to change the amplitude of oscillation functions, for example. 
+2. Pick something from [this blog](https://obsessedbythegrid.tumblr.com/) or elsewhere that has a grid as a strong visual element, and reproduce it, or create something inspired by it, using 2d nested for loops.
+3. There will be a midterm assignment a few weeks from now, and it will be similar to the game sketch we did last week. Suggest 2-3 ideas for a small game that you think you might be interested to tackle, based on the kind of simple interactions we've been doing so far, and explain how you think you might make it.
