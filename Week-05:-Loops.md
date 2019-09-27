@@ -47,7 +47,7 @@ So there are three components to creating a basic loop:
 2. setting a conditional expression based on that variable's value, e.g. `while (i < 10)`
 3. opening a scope and iterating the variable inside so that the condition will eventually resolve false, e.g. `i++;`
 
-As discussed in class, this is precisely what using a for loop organizes for us. Instead of having separate lines of code to accomplish each of the above, we can do it in a single line with a for loop:
+As discussed in class, this is precisely what using a **for loop** organizes for us. Instead of having separate lines of code to accomplish each of the above, we can do it in a single line with a **for loop**:
 
 ```
 for (int i = 0; i < 10; i++) {
@@ -55,7 +55,7 @@ for (int i = 0; i < 10; i++) {
 }
 ```
 
-In parentheses, the for loop creates the iterator variable and sets an initial value (`int i = 0;`), sets a condition (`i < 10;`), and increments the value so that the condition will eventually resolve to false (`i++`). Notice the semicolons separating each section.
+In parentheses, the **for loop** creates the iterator variable and sets an initial value (`int i = 0;`), sets a condition (`i < 10;`), and increments the value so that the condition will eventually resolve to false (`i++`). Notice the semicolons separating each section.
 
 #### Using the loop step inside the enclosing scope
 
