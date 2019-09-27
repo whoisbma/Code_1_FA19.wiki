@@ -82,11 +82,15 @@ for (int i = 0; i < 10; i++) {
 
 #### Other topics covered
 
-See the reference list for a review of sine and cosine, more incredibly useful concepts.
+See the reference list for a review of sine and cosine, more very important concepts.
 
 ## Reference
 
-Trigonometry primer - [https://processing.org/tutorials/trig/](https://processing.org/tutorials/trig/)
+Trigonometry tutorial - [https://processing.org/tutorials/trig/](https://processing.org/tutorials/trig/)
+
+Interaction tutorial for Processing, includes key events - [https://processing.org/tutorials/interactivity/](https://processing.org/tutorials/interactivity/)
+
+Interaction tutorial for P5.js, includes key events - [https://p5js.org/learn/interactivity.html](https://p5js.org/learn/interactivity.html)
 
 Processing videos by Daniel Shiffman:
 * [While loops](https://www.youtube.com/watch?v=RtAPBvz6k0Y)
@@ -96,6 +100,7 @@ Processing videos by Daniel Shiffman:
 * [Nested loops](https://youtu.be/H7frvcAHXps)
 * [Trigonometry and polar coordinates](https://youtu.be/znOBmOrtz_M)
 * [Simple harmonic motion](https://youtu.be/GvwPwIUSYqE)
+* [keyPressed and mousePressed events and booleans](https://youtu.be/UvSjtiW-RH8)
 
 There aren't as many on the topics that we covered, but here are a few P5.js videos by Daniel Shiffman:
 * [While and for loops](https://youtu.be/cnRD9o6odjk)
