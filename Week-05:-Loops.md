@@ -6,10 +6,10 @@
 * Loops with Processing drawing functions 
 * Nesting loops for 2 and 3 dimensional drawing
 * Keyboard input with [`keyPressed`](https://processing.org/reference/keyPressed.html) bool
-* Keyboard input with `[keyPressed()](https://processing.org/reference/keyPressed_.html)` event
-* ASCII, `[key](https://processing.org/reference/key.html)` and `[keyCode](https://processing.org/reference/keyCode.html)`
+* Keyboard input with [`keyPressed()`](https://processing.org/reference/keyPressed_.html) event
+* ASCII, [`key`](https://processing.org/reference/key.html) and [`keyCode`](https://processing.org/reference/keyCode.html)
 * Using `dist()`, `map()`, `random()` with loops
-* Oscillation with `[sin()](https://processing.org/reference/sin_.html)` and `[cos()](https://processing.org/reference/cos_.html)`
+* Oscillation with [`sin()`](https://processing.org/reference/sin_.html) and [`cos()`](https://processing.org/reference/cos_.html)
 * Using oscillations to create periodic motion
 
 ## Review
