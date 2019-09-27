@@ -14,7 +14,31 @@
 
 ## Review
 
+Loops are similar to if statements in that they contain an expression that will resolve to true or false. For example,
+
+`if (x < 10) {}` and `while (x < 10) {}` both contain `x < 10`, which will resolve to a boolean.
+
+The difference between if statements and loops is that if statements will branch based on the resolution of the conditional, then continue on with the program. Loops however will repeatedly re-run the code inside its enclosing scope until the boolean expression resolves false. 
+
+```
+// a conditional:
+if (true) {
+  println("i will print once");
+}
+
+// a while loop:
+while (true) {
+  println("i will print FOREVER");
+}
+```
+
+This means that you will need to carefully control the execution of your loop with, usually, an iterating variable.
+
+
+
 ## Reference
+
+Trigonometry primer - [https://processing.org/tutorials/trig/](https://processing.org/tutorials/trig/)
 
 Processing videos by Daniel Shiffman:
 * [While loops](https://www.youtube.com/watch?v=RtAPBvz6k0Y)
