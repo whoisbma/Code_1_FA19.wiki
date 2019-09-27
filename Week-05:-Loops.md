@@ -16,7 +16,7 @@
 
 Loops are similar to if statements in that they contain an expression that will resolve to true or false. For example,
 
-`if (x < 10) {}` and `while (x < 10) {}` both contain `x < 10`, which will resolve to a boolean.
+`if (x < 10) {}` and `while (x < 10) {}` both contain `x < 10`, which will resolve to a boolean because of the `<` symbol. Review last week's class material if you're unsure about how this works.
 
 The difference between if statements and loops is that if statements will branch based on the resolution of the conditional, then continue on with the program. Loops however will repeatedly re-run the code inside its enclosing scope until the boolean expression resolves false. 
 
@@ -34,7 +34,18 @@ while (true) {
 
 This means that you will need to carefully control the execution of your loop with, usually, an iterating variable.
 
+```
+int i = 0;
+while (i < 10) {
+  println("i will print ten times");
+  i++;
+}
+```
 
+So there are three components to creating a basic loop:
+1. creating a variable to track and setting its initial value, e.g. `int i = 0;`
+2. setting a conditional expression based on that variable's value, e.g. `while (i < 10)`
+3. opening a scope and iterating the variable inside so that the condition will eventually resolve false, e.g. `i++;`
 
 ## Reference
 
