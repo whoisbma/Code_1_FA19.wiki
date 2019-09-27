@@ -47,6 +47,25 @@ So there are three components to creating a basic loop:
 2. setting a conditional expression based on that variable's value, e.g. `while (i < 10)`
 3. opening a scope and iterating the variable inside so that the condition will eventually resolve false, e.g. `i++;`
 
+As discussed in class, this is precisely what using a for loop organizes for us. Instead of having separate lines of code to accomplish each of the above, we can do it in a single line with a for loop:
+
+```
+for (int i = 0; i < 10; i++) {
+  println("this will print 10 times");
+}
+```
+
+In parentheses, the for loop creates the iterator variable and sets an initial value (`int i = 0;`), sets a condition (`i < 10;`), and increments the value so that the condition will eventually resolve to false (`i++`). Notice the semicolons separating each section.
+
+An incredibly important concept to get is how to use the iterator value inside the loop's enclosing scope. This is how you can keep track of what step the loop is on, which means you can pass different values based on the progress of the loop to whatever is inside. 
+
+```
+for (int i = 0; i < 10; i++) {
+  println("loop step " + i);
+  doThingWithIter(i);
+}
+```
+
 ## Reference
 
 Trigonometry primer - [https://processing.org/tutorials/trig/](https://processing.org/tutorials/trig/)
