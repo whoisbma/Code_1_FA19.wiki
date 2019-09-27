@@ -57,6 +57,8 @@ for (int i = 0; i < 10; i++) {
 
 In parentheses, the for loop creates the iterator variable and sets an initial value (`int i = 0;`), sets a condition (`i < 10;`), and increments the value so that the condition will eventually resolve to false (`i++`). Notice the semicolons separating each section.
 
+#### Using the loop step inside the enclosing scope
+
 An incredibly important concept to get is how to use the iterator value inside the loop's enclosing scope. This is how you can keep track of what step the loop is on, which means you can pass different values based on the progress of the loop to whatever is inside. 
 
 ```
@@ -65,6 +67,22 @@ for (int i = 0; i < 10; i++) {
   doThingWithIter(i);
 }
 ```
+
+#### Nested loops
+
+Like with any scope in programming, you can have loops inside of loops inside of loops. This is an incredibly useful technique when you're using loops in ways related to things that are multidimensional, such as for example the canvas that we use to draw on - it has x and y dimensions. The loop step increment variables can therefore be used for each dimension correspondingly, for example x dimension for i and y dimension for y. See the examples in the link below.
+
+```
+for (int i = 0; i < 10; i++) {
+  for (int j = 0; j < 10; j++) {
+    println("this will print 100 times");
+  }
+}
+```
+
+#### Other topics covered
+
+See the reference list for a review of sine and cosine, more incredibly useful concepts.
 
 ## Reference
 
