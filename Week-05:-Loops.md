@@ -108,6 +108,8 @@ There aren't as many on the topics that we covered, but here are a few P5.js vid
 
 ## Examples
 
+Code from class and more is up here, please review carefully: [https://github.com/whoisbma/Code_1_FA19/tree/master/w05_loops](https://github.com/whoisbma/Code_1_FA19/tree/master/w05_loops)
+
 ## Reading
 
 Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
