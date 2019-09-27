@@ -64,7 +64,6 @@ An incredibly important concept to get is how to use the iterator value inside t
 ```
 for (int i = 0; i < 10; i++) {
   println("loop step " + i);
-  doThingWithIter(i);
 }
 ```
 
