@@ -6,7 +6,7 @@
 * Why use arrays?
 * Using arrays with loops
 * Using dist(), map(), random(), oscillation with arrays
-* Multidimensional arrays in Processing and [P5.js](https://p5js.org/examples/arrays-array-2d.html)
+* Multidimensional arrays in [Processing](https://processing.org/tutorials/2darray/) and [P5.js](https://p5js.org/examples/arrays-array-2d.html)
 * Simple sin()/cos() mapping
 * Loop 1D/2D conversion
 
