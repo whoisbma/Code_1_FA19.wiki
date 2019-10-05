@@ -12,16 +12,6 @@
 
 ## Review
 
-## Resources
-
-* [Using the modulo operator](https://youtu.be/r5Iy3v1co0A)
-
-## Reading
-
-## Homework
-
-## Extra Credit
-
 
 modulo for -
 - simple looping
@@ -68,4 +58,16 @@ data dimensions are only for you to think about how you want to organize the sam
 converting 1d to 2d dimensions and vice versa
 
 sketch started in class - game with array data
+
+
+## Resources
+
+* [Using the modulo operator](https://youtu.be/r5Iy3v1co0A)
+
+## Reading
+
+## Homework
+
+## Extra Credit
+
 
