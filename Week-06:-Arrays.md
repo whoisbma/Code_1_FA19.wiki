@@ -63,7 +63,13 @@ sketch started in class - game with array data
 ## Resources
 
 * [Processing array tutorial](https://processing.org/tutorials/arrays/)
+* [What is an array? (Dan Shiffman with Processing)](https://youtu.be/NptnmWvkbTw)
+* [Using arrays (Dan Shiffman with Processing)](https://youtu.be/47JBVxCWXJA)
+* [What is an array? (Dan Shiffman with P5.js)](https://youtu.be/VIQoUghHSxU)
+* [Arrays and loops (Dan Shiffman with P5.js)](https://youtu.be/RXWO3mFuW-I)
+* [Javascript array guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) - this is a more in-depth explanation of arrays in Javascript than we have done in Processing. Javascript arrays are a kind of complicated topic that we won't be covering in detail in Code 1 so feel free to dive in if you are pursuing P5.js. 
 * [Using the modulo operator](https://youtu.be/r5Iy3v1co0A)
+
 
 ## Reading
 
