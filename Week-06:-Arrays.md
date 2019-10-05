@@ -62,6 +62,7 @@ sketch started in class - game with array data
 
 ## Resources
 
+* [Processing array tutorial](https://processing.org/tutorials/arrays/)
 * [Using the modulo operator](https://youtu.be/r5Iy3v1co0A)
 
 ## Reading
