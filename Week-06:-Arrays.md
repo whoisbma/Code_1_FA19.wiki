@@ -1,4 +1,27 @@
-tba
+## Topics
+
+* [Modulo operator](https://processing.org/reference/modulo.html)
+* HSB color mode
+* Array syntax in Processing and P5.js
+* Why use arrays?
+* Using arrays with loops
+* Using dist(), map(), random(), oscillation with arrays
+* Multidimensional arrays
+* Simple sin()/cos() mapping
+* Loop 1D/2D conversion
+
+## Review
+
+## Resources
+
+* [Using the modulo operator](https://youtu.be/r5Iy3v1co0A)
+
+## Reading
+
+## Homework
+
+## Extra Credit
+
 
 modulo for -
 - simple looping
