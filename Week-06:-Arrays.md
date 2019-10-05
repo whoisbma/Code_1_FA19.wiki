@@ -2,11 +2,11 @@
 
 * [Modulo operator](https://processing.org/reference/modulo.html)
 * HSB color mode ([Processing](https://processing.org/reference/colorMode_.html), [P5.js](https://p5js.org/reference/#/p5/colorMode) reference)
-* Array syntax in Processing and P5.js
+* Array syntax in [Processing](https://processing.org/reference/Array.html) and [P5.js](https://p5js.org/examples/arrays-array.html)
 * Why use arrays?
 * Using arrays with loops
 * Using dist(), map(), random(), oscillation with arrays
-* Multidimensional arrays
+* Multidimensional arrays in Processing and [P5.js](https://p5js.org/examples/arrays-array-2d.html)
 * Simple sin()/cos() mapping
 * Loop 1D/2D conversion
 
