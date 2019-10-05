@@ -77,4 +77,4 @@ sketch started in class - game with array data
 
 ## Extra Credit
 
-
+[Manfred Mohr exhibition at Bitforms](https://mailchi.mp/bitforms/i-can-trust-the-machine?e=8b4e4fd428)
