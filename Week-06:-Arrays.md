@@ -1,7 +1,7 @@
 ## Topics
 
 * [Modulo operator](https://processing.org/reference/modulo.html)
-* HSB color mode
+* HSB color mode ([Processing](https://processing.org/reference/colorMode_.html), [P5.js](https://p5js.org/reference/#/p5/colorMode))
 * Array syntax in Processing and P5.js
 * Why use arrays?
 * Using arrays with loops
