@@ -12,10 +12,39 @@
 
 ## Review
 
+#### Arrays
 
-modulo for -
-- simple looping
-- doing things in a multiple of a value i.e. changing random color
+#### Modulo
+
+The modulo is an arithmetic operator that returns the remainder of a division.
+
+For example, `100 % 100` returns a remainder of 0. `100 % 101` returns a remainder of 1, as does `100 % 1`.
+
+This is extremely useful for doing simple looping of a value, for example a color value starting at zero, incrementing to 255, and then repeating. These two bits of code do the same thing:
+
+```
+if (c > 255) {
+  c = 0;
+} else {
+  c++;
+}
+```
+
+```
+c = (c + 1) % 255;
+```
+
+Another common usage for the modulo is to do something when a value is at a multiple of a number. For example, change the value of a variable every other frame:
+
+```
+if (frameCount % 2 == 0) {
+  n = random(100);
+}
+```
+
+#### Dimensionality
+
+
 
 
 avoid repeating yourself! the goal for arrays. 
