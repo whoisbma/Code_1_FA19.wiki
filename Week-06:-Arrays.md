@@ -14,6 +14,28 @@
 
 #### Arrays
 
+Arrays are simply lists of data, and allow you to use techniques like loops to access and modify large collections of data without creating individual variables for each one. Just like loops, the main thing you should be thinking about arrays is that they are tools for you to avoid doing repetitive work.
+
+Arrays in Processing are very different from arrays in Javascript. Please see the details in the reference links to understand the differences if you're using P5.js, but the main idea is that in Processing, arrays need to be two critical things:
+1. They need to be sized explicitly - their size can't be changed without recreating the array.
+2. They can only store values of a single type (ints, floats, Strings, bools etc.)
+
+You access the values stored at the different positions in the array with an index value inside square brackets.
+This can be very useful in loops - this way you can loop through all the positions of an array and access the contained values:
+
+```
+// create an array of integers with 10 positions
+int[] myArray = new int[10];
+
+// loop through every position in the array and 
+// set a random number as its value.
+for (int i = 0; i < myArray.length; i++) {
+  myArray[i] = random(100);
+}
+```
+
+Also remember that arrays have properties like `length` that can be accessed with the "dot operator." This returns the total size of the array, making determining loop ranges very convenient. We'll see more of the dot operator later in the class.
+
 #### Modulo
 
 The modulo is an arithmetic operator that returns the remainder of a division.
@@ -44,47 +66,11 @@ if (frameCount % 2 == 0) {
 
 #### Dimensionality
 
+There are a few sketches in the examples that demonstrate converting 1d to 2d dimensions and vice versa. This is can be very useful and is also just a reminder that 1d vs. 2d data doesn't mean the data is actually different. A 2d 10 by 10 loop can fill 100 values, just as a 1d 100 loop can fill the same 100 values. Dimensionality of data is just about organizing it differently. The organization of your data is just a tool for you to use in figuring out the best way for you to organize your program and data.
 
 
-
-avoid repeating yourself! the goal for arrays. 
-
-data storage --> variables - integers floats chars booleans
-data can also be stored in "collections" of variables.
-
-array is kind of a list. we access the values in the list by providing 
-an "index" value.
-
-// processing no go
-{ 'a', 10, 10.04, false }
-// processing needs to know what type of values are stored in an array.
-{ 10, 100, 10000, 9942983 }
-{ 2.32, 9.91, 92.1 }
-{ "hello", "i", "am", "array" } 
-
-javascript doesn't enforce this
-
-arrays have "properties" like "length". we access them through the "dot operator."
-myInts.length 
-it returns the total size of the array. convenient for loops.
-
-initializer list - telling the array exactly what's in it. 
-int[] myInts = {0, 1, 2, 3, 4};
-this is not optimal for us usually.
-
-HSB color mode
 
 changing sin output from -1 to 1 to 0 to 1.
-
-ball "race"
-
-bouncing balls
-
-2d loops to fill 2d data
-
-data dimensions are only for you to think about how you want to organize the same information
-
-converting 1d to 2d dimensions and vice versa
 
 sketch started in class - game with array data
 
