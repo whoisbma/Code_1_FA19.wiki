@@ -97,3 +97,5 @@ There is currently a [Manfred Mohr exhibition at Bitforms](https://mailchi.mp/bi
 * [Press release](https://bitforms.art/exhibitions/mohr-2019/pr)
 * [Exhibition page](https://bitforms.art/exhibitions/mohr-2019)
 * [I can trust the machine](https://vimeo.com/360846945)
+
+If you've been missing homework assignments or readings, this is a good opportunity to make up some of the points.
