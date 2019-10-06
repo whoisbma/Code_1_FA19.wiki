@@ -68,13 +68,6 @@ if (frameCount % 2 == 0) {
 
 There are a few sketches in the examples that demonstrate converting 1d to 2d dimensions and vice versa. This is can be very useful and is also just a reminder that 1d vs. 2d data doesn't mean the data is actually different. A 2d 10 by 10 loop can fill 100 values, just as a 1d 100 loop can fill the same 100 values. Dimensionality of data is just about organizing it differently. The organization of your data is just a tool for you to use in figuring out the best way for you to organize your program and data.
 
-
-
-changing sin output from -1 to 1 to 0 to 1.
-
-sketch started in class - game with array data
-
-
 ## Resources
 
 * [Processing array tutorial](https://processing.org/tutorials/arrays/)
@@ -88,14 +81,19 @@ sketch started in class - game with array data
 
 ## Reading
 
+Read chapter 6 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
+
 ## Homework
+
+Continue the "game" with arrays that you started in class. The idea is to expand on the idea of the bouncing ball in some way, using lots of objects managed with arrays of data instead of a single one. If you're struggling to get something working, look back at the old example from week 3 [here](https://github.com/whoisbma/Code_1_FA19/blob/master/w04_conditionals/w04k_simpleGame/w04k_simpleGame.pde) and try to get it working with arrays of targets instead of a single one. Refer to the [bouncing balls example](https://github.com/whoisbma/Code_1_FA19/blob/master/w06_arrays/w06c_bouncingBalls/w06c_bouncingBalls.pde) from this week if you're having trouble.
+Some ideas for what you could do for expanded gameplay:
+* Have a mouse controlled object that is aiming to "pick up" as many erratically moving objects as possible in a limited amount of time. Picking them up could reduce their radius to zero. 
+* Have a keyboard controlled object move around the screen, avoiding bouncing balls. The radius of the balls increases over time. When it finally touches one, the score is based on the amount of time the player survived.
 
 ## Extra Credit
 
-[Manfred Mohr exhibition at Bitforms](https://mailchi.mp/bitforms/i-can-trust-the-machine?e=8b4e4fd428)
+There is currently a [Manfred Mohr exhibition at Bitforms](https://mailchi.mp/bitforms/i-can-trust-the-machine?e=8b4e4fd428). Check out the exhibition, document a work you saw there, and create and submit a Processing sketch based on it.
 
-[Press release](https://bitforms.art/exhibitions/mohr-2019/pr)
-
-[Exhibition page](https://bitforms.art/exhibitions/mohr-2019)
-
-[I can trust the machine](https://vimeo.com/360846945)
+* [Press release](https://bitforms.art/exhibitions/mohr-2019/pr)
+* [Exhibition page](https://bitforms.art/exhibitions/mohr-2019)
+* [I can trust the machine](https://vimeo.com/360846945)
