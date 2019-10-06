@@ -78,6 +78,9 @@ There are a few sketches in the examples that demonstrate converting 1d to 2d di
 * [Javascript array guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) - this is a more in-depth explanation of arrays in Javascript than we have done in Processing. Javascript arrays are a kind of complicated topic that we won't be covering in detail in Code 1 so feel free to dive in if you are pursuing P5.js. 
 * [Using the modulo operator](https://youtu.be/r5Iy3v1co0A)
 
+## Examples
+
+See the examples for this week [here](https://github.com/whoisbma/Code_1_FA19/tree/master/w06_arrays). Please review them thoroughly.
 
 ## Reading
 
