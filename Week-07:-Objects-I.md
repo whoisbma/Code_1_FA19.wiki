@@ -73,6 +73,8 @@ void draw() {
 
 ## Resources
 
+[Daniel Shiffman playlist on OOP in Processing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i)
+
 ## Examples
 
 ## Reading
