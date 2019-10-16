@@ -5,6 +5,10 @@
 * Dot operator, `this`, `new` 
 * Using objects in arrays
 * Bouncing ball (or walker or similar) as a class vs. as a collection of independent data
+* Dynamic vs. non-dynamic collections
+* Why use objects/classes?
+* Using dist(), map(), random(), oscillation with objects
+* Particle systems
 
 ## Review
 
