@@ -4,11 +4,11 @@
 * Constructors, member variables, functions/methods
 * Dot operator, `this`, `new` 
 * Using objects in arrays
-* Bouncing ball (or walker or similar) as a class vs. as a collection of independent data
+* Bouncing ball as a class vs. as a collection of independent data
 * Dynamic vs. non-dynamic collections
-* Why use objects/classes?
-* Using dist(), map(), random(), oscillation with objects
+* ArrayLists
 * Particle systems
+* Why use objects/classes?
 
 ## Review
 
@@ -77,9 +77,19 @@ void draw() {
 
 ## Resources
 
-* [Daniel Shiffman playlist on OOP in Processing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i)
-* [Daniel Shiffman video on objects in P5.js](https://youtu.be/-e5h4IGKZRY)
-* [Daniel Shiffman - objects and javascript arrays in p5.js](https://youtu.be/fBqaA7zRO58)
+Processing:
+
+* [Daniel Shiffman playlist on objects and classes in Processing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i)
+* [Arrays of objects in Processing](https://youtu.be/-sSRHRfK2EU)
+* [Particle Systems](https://youtu.be/vdgiqMkFygc)
+* [ArrayLists in Processing](https://youtu.be/HnSJZ4qTcwY)
+* [Deleting objects from ArrayLists](https://youtu.be/IsdZKG9wyBc)
+* [Particle system class](https://youtu.be/krRpZFU6rSI)
+
+P5.js:
+
+* [Objects in P5.js](https://youtu.be/-e5h4IGKZRY)
+* [Objects and javascript arrays in p5.js](https://youtu.be/fBqaA7zRO58)
 
 ## Examples
 
