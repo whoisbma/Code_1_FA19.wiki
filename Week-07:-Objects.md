@@ -14,14 +14,20 @@
 
 The purpose of a class is to serve as a template used to create "instances" of objects. Objects can have their own data (i.e. class variables, AKA fields or member variables) and their own functionality (class functions, AKA methods).
 
-All classes need to be defined before they can be used to instantiate objects.
+All classes need to be defined before they can be used to instantiate objects. The definition of classes should at minimum establish the following:
+* class name
+* class variables
+* class constructor
+* class functions
 
 ```
 class MyClass {
+  // class variables-------------------------------------
   // objects get their own copy of class member variables.
   int myInt;
   float myFloat;
 
+  // class constructor-----------------------------------
   MyClass() {
     // the special "constructor" function gets called automatically 
     // whenever an object of this class is created.
@@ -32,6 +38,7 @@ class MyClass {
     myFloat = 9.99;
   }
 
+  // class functions-------------------------------------
   void myFunction() {
     // class functions are used to hold some class-specific behavior 
     // that can be accessed by every object instance.
@@ -112,4 +119,11 @@ P5.js videos:
 
 ## Reading
 
+Read chapter 7 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
+
 ## Homework
+
+Pick an old homework sketch and convert it to use classes.
+Particle system to simulate some natural behavior.
+Extra credit from last week still valid
+
