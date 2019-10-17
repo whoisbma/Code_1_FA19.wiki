@@ -17,19 +17,25 @@ The purpose of a class is to serve as a template used to create "instances" of o
 All classes need to be defined before they can be used to instantiate objects.
 
 ```
-class ClassName {
-  // objects can have their own member variables.
-  int myClassInt;
-  float myClassFloat;
+class MyClass {
+  // objects get their own copy of class member variables.
+  int myInt;
+  float myFloat;
 
-  ClassName() {
+  MyClass() {
     // the special "constructor" function gets called automatically 
-      // whenever an object of this class is created.
+    // whenever an object of this class is created.
+    // the name of the constructor is the name of the class, and
+    // there is no return type.
+    // just as with any other function, constructors can take arguments 
+    myInt = 10;
+    myFloat = 9.99;
   }
 
-  void myClassFunction() {
-    // this function is some class-specific behavior that will 
-      // belong to every object instance.
+  void myFunction() {
+    // class functions are used to hold some class-specific behavior 
+    // that can be accessed by every object instance.
+    println(myInt + myFloat);
   }
 }
 ```
@@ -38,18 +44,18 @@ Once a class has been defined, you can use it to create object instances. These 
 
 ```
 // creating two objects of type ClassName
-ClassName myObject1 = new ClassName();
-ClassName myObject2 = new ClassName();
+MyClass myObject1 = new MyClass();
+MyClass myObject2 = new MyClass();
 
 // creating an array of 5 ClassName objects
-ClassName[] arrayOfObjects = new ClassName[5];
+MyClass[] myArray  = new MyClass[5];
 for (int i = 0; i < arrayOfObjects.length; i++) {
-  arrayOfObjects[i] = new ClassName();
+  myArray[i] = new MyClass();
 }
 
 // creating an ArrayList that will store ClassName objects, then add one object
-ArrayList<ClassName> objectArrayList = new ArrayList<ClassName>();
-objectArrayList.add(new ClassName());
+ArrayList<MyClass> myArrayList = new ArrayList<MyClass>();
+myArrayList.add(new MyClass());
 ```
 
 In order to use objects that you've instantiated, their class methods or variables should be used in the sketch somehow.
@@ -57,19 +63,26 @@ In order to use objects that you've instantiated, their class methods or variabl
 ```
 void draw() {
   // calling a class method of one object
-  myObject1.myClassFunction();
+  myObject1.myFunction();
+
   // printing a field value of another
-  println(myObject2.myClassInt);
+  println(myObject2.myInt);
 
   // calling a class method on all the objects in the array
-  for (int i = 0; i < arrayOfObjects.length; i++) {
-    arrayOfObjects[i].myClassFunction();
+  for (int i = 0; i < myArray.length; i++) {
+    myArray[i].myFunction();
   }
 
   // calling a class method on all the objects in an ArrayList
-  for (int i = 0; i < objectArrayList.size(); i++) {
-    ClassName obj = objectArrayList.get(i);
-    obj.myClassFunction();
+  for (int i = 0; i < myArrayList.size(); i++) {
+    MyClass temp = myArrayList.get(i);
+    temp.myFunction();
+  }
+
+  // a 'range-based loop', another way to access all elements of 
+  // a higher level collection type like ArrayLists:
+  for (MyClass temp : myArrayList) {
+    temp.myFunction();
   }
 }
 
