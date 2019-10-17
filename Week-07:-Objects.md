@@ -1,12 +1,12 @@
 ## Topics
 
-* Classes vs. Objects
+* [Classes](https://processing.org/reference/class.html) and Objects (instances of classes)
 * Constructors, member variables, functions/methods
 * Dot operator, `this`, `new` 
 * Using objects in arrays
 * Bouncing ball as a class vs. as a collection of independent data
 * Dynamic vs. non-dynamic collections
-* ArrayLists
+* [ArrayLists](https://processing.org/reference/ArrayList.html)
 * Particle systems
 * Why use objects/classes?
 
@@ -88,9 +88,13 @@ void draw() {
 
 ``` 
 
+The basic benefits of using classes and objects is to package both data and functionality in an abstraction, like "Ball" or "Particle". This is a very powerful tool and makes reasoning about complicated programming tasks much easier than dealing with basic data types only.
+
 ## Resources
 
-Processing:
+[Object-oriented programming tutorial](https://processing.org/tutorials/objects/)
+
+Processing videos:
 
 * [Daniel Shiffman playlist on objects and classes in Processing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i)
 * [Arrays of objects in Processing](https://youtu.be/-sSRHRfK2EU)
@@ -99,7 +103,7 @@ Processing:
 * [Deleting objects from ArrayLists](https://youtu.be/IsdZKG9wyBc)
 * [Particle system class](https://youtu.be/krRpZFU6rSI)
 
-P5.js:
+P5.js videos:
 
 * [Objects in P5.js](https://youtu.be/-e5h4IGKZRY)
 * [Objects and javascript arrays in p5.js](https://youtu.be/fBqaA7zRO58)
