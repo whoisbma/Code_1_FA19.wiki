@@ -139,6 +139,8 @@ P5.js videos:
 
 ## Examples
 
+[Examples for this week](https://github.com/whoisbma/Code_1_FA19/tree/master/w07_objects)
+
 ## Reading
 
 Read chapter 7 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
