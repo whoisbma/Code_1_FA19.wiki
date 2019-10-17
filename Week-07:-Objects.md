@@ -21,6 +21,7 @@ All classes need to be defined before they can be used to instantiate objects. T
 * class functions
 
 ```
+// class name--------------------------------------------
 class MyClass {
   // class variables-------------------------------------
   // objects get their own copy of class member variables.
