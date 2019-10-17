@@ -12,6 +12,8 @@
 
 ## Review
 
+#### Using classes and objects
+
 The purpose of a class is to serve as a template used to create "instances" of objects. Objects can have their own data (i.e. class variables, AKA fields or member variables) and their own functionality (class functions, AKA methods).
 
 All classes need to be defined before they can be used to instantiate objects. The definition of classes should at minimum establish the following:
@@ -97,6 +99,25 @@ void draw() {
 ``` 
 
 The basic benefits of using classes and objects is to package both data and functionality in an abstraction, like "Ball" or "Particle". This is a very powerful tool and makes reasoning about complicated programming tasks much easier than dealing with basic data types only.
+
+#### Using ArrayLists
+
+In Processing, ArrayLists are a higher-level type of data structure than an array. The main difference is that we can use an ArrayList without explicitly declaring how many elements it can store - it's dynamic: it grows and shrinks according to what's been added to it. 
+
+ArrayLists are a kind of templated structure - this means that when creating them, the programmer will need to tell the computer what kind of object type it should store.
+
+```
+// create an arraylist that holds objects of class ObjectType
+ArrayList<ObjectType> myArrayList = new ArrayList<ObjectType>();
+```
+
+The main ArrayList functionality can be seen in three functions:
+
+`add(objectInstance)` - takes as an argument an instance of the class it is intended to store
+`remove(index)` - takes the index of the element to remove
+`get(index)` - returns the object at the index position supplied
+
+Because arraylists are flexible in size, the programmer can use them to store dynamically increasing or decreasing amounts of object instances, making them a perfect candidate for holding the particles in a particle system, along with countless other possible uses.
 
 ## Resources
 
