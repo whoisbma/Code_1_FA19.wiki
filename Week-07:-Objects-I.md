@@ -79,6 +79,7 @@ void draw() {
 
 * [Daniel Shiffman playlist on OOP in Processing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i)
 * [Daniel Shiffman video on objects in P5.js](https://youtu.be/-e5h4IGKZRY)
+* [Daniel Shiffman - objects and javascript arrays in p5.js](https://youtu.be/fBqaA7zRO58)
 
 ## Examples
 
