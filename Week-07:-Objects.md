@@ -145,7 +145,25 @@ Read chapter 7 of FORM + CODE and post a short (~100 word) reading response to t
 
 ## Homework
 
-Pick an old homework sketch and convert it to use classes.
-Particle system to simulate some natural behavior.
-Extra credit from last week still valid
+There are two homework sketches due for next week. Feel free to use either Processing or P5.js as usual though if you want to use P5.js you'll need to research the use of classes/objects in Javascript, it's a little different. Check the resources above.
 
+* Pick an old homework sketch and convert it to use classes. It's up to you to determine how to incorporate the use of classes. The bouncing ball is a little obvious at this point, so pick something from earlier and try to add some new functionality.
+* Modify the particle system example to simulate some natural behavior. Think about how you could change the behavior of particles to represent something like smoke, fire, rain, or some other phenomena.
+
+Also, the extra credit from last week is still valid. See the info in the Week 6 page.
+
+## Midterm
+
+The midterm is due in two weeks, October 30 at 6PM - you'll need to submit via canvas as usual. Start working on it this week, we'll have some work time in class next week, and on the due date we'll playtest in class. Use some of your ideas about a simple game from a few weeks ago as a starting point, or some of the work you've done during in-class pair work. The midterm criteria is shared between code classes.
+
+#### Midterm criteria:
+
+For the midterm project, you will design a minimalist, arcade-style video game. 
+
+* Character Navigator - Incorporate a character who will serve as the navigator of the game. Think about how you should be designing this character to fit the game narrative. 
+
+* Beginning / Middle / End Scenes - Incorporate three scenes in your game, each representing the beginning, the middle and the end. At the end of your game, incorporate a feature so that the player can hit a button to play again. 
+
+* Keyboard Interaction - Incorporate keyboard interaction in your game. Make it easy for the player to figure out which keys to press. 
+
+* Canvas Size - 600 pixel width * 400 pixel height
