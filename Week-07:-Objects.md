@@ -164,6 +164,8 @@ For the midterm project, you will design a minimalist, arcade-style video game.
 
 * Beginning / Middle / End Scenes - Incorporate three scenes in your game, each representing the beginning, the middle and the end. At the end of your game, incorporate a feature so that the player can hit a button to play again. 
 
+* Visuals - we haven't yet learned in class how to use images - you should feel free to research how to do so, or create functions that use processing drawing functions to create simple representative images (for example, remember the target example from a few weeks ago).
+
 * Keyboard Interaction - Incorporate keyboard interaction in your game. Make it easy for the player to figure out which keys to press. 
 
 * Canvas Size - 600 pixel width * 400 pixel height
