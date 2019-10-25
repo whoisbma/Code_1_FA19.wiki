@@ -31,7 +31,7 @@
 a place to store your commits/repos
 
 * create a repository
-* get the link (https://github.com/username/reponam;e.git)
+* get the link (e.g. https://github.com/username/reponame.git)
 * use the link in the local repo - `git remote add origin https://github.com/username/reponame.git`
 * push any new commits to github - `git push origin master`
 
