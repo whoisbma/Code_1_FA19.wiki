@@ -49,6 +49,7 @@ a place to store your commits/repos
 
 * [https://rogerdudler.github.io/git-guide/](https://rogerdudler.github.io/git-guide/)
 * [https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/](https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/)
+* [https://www.pcmag.com/feature/348634/the-forgotten-world-of-dumb-terminals](https://www.pcmag.com/feature/348634/the-forgotten-world-of-dumb-terminals)
 
 ## Examples
 
