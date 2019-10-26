@@ -45,3 +45,19 @@ a place to store your commits/repos
 * use the link in the local repo - `git remote add origin https://github.com/username/reponame.git`
 * push any new commits to github - `git push origin master`
 
+## Reference
+
+* [https://rogerdudler.github.io/git-guide/](https://rogerdudler.github.io/git-guide/)
+* [https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/](https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/)
+
+## Examples
+
+No code this week!
+
+## Reading
+
+No reading this week!
+
+## Homework
+
+The only homework for this week is your midterm! See Week 07 for details. Push your code to a github repo and send the link via the Canvas assignment.
