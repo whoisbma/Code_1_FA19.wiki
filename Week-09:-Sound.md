@@ -52,3 +52,10 @@ The last example, [w09e_classesAndSound](https://github.com/whoisbma/Code_1_FA19
 Please read this [Processing sound tutorial](https://processing.org/tutorials/sound/), also linked above. No discussion board needed this week but this is important background for how sound works in code.
 
 ## Homework
+
+There are two sketches due next week. Post the links to their github repos in Canvas and note the different submission deadline.
+
+1. Add sound to your midterm! Use whichever aspects of the Sound or Minim libraries that you like. This can be as simple as background music, or as complex as fulfilling the requirement of the second sketch, below.
+2. [w09e_classesAndSound](https://github.com/whoisbma/Code_1_FA19/tree/master/w09_sound/w09e_classesAndSound) acts as a kind of random composition generator - creating sounds based on ball objects colliding with the bounds of the canvas. Create your own sketch with audio where a unique composition is created based on user input and/or emergent behavior. 
+
+If you fulfill the requirements of the second sketch in your first, you can just submit the one and it will count for both.
