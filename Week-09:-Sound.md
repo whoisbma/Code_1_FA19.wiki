@@ -1,6 +1,8 @@
 ## Topics
 
 * Git and Github review
+* [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) format for Git README.md files
+* [.gitignore](https://help.github.com/en/github/using-git/ignoring-files) files
 * What are [libraries](https://processing.org/reference/libraries/)?
 * [Open source software](https://en.wikipedia.org/wiki/Open-source_software)
 * Using the [Sound](https://processing.org/reference/libraries/sound/index.html) included library
