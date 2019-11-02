@@ -7,7 +7,11 @@
 
 ## Review
 
-####
+#### Sound resources:
+
+* [https://freesound.org/](Freesound.org) - find audio you can use in your projects here
+* [https://www.bfxr.net/](BFXR) - simple sound effect synthesizer
+* [https://jfxr.frozenfractal.com/](JFXR) - a follow up to BFXR
 
 #### Artists & projects with interesting use of audio:
 
@@ -19,9 +23,9 @@
   * [Electroplankton (Nintendo DS)](https://youtu.be/ttFoK8BTXM4)
 * [Daito Manabe's electric stimulus](https://youtu.be/pLAma-lrJRM)
 * [R. Luke Dubois' Kiss](https://vimeo.com/13792228)
+* [Glen Forrester's GNILLEY](https://youtu.be/QYPwYfbi8jA) - a good example of using sound as an input
 
-
-## Resources
+## Reference
 
 Sound in Processing:
 
