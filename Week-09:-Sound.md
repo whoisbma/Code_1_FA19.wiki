@@ -65,4 +65,4 @@ There are two sketches due next week. Post the links to their github repos in Ca
 
 If you fulfill the requirements of the second sketch in your first, you can just submit the one and it will count for both.
 
-Extra credit: in either sketch, use the microphone input to affect the state and output of your program.
+_Extra credit: in either sketch, use the microphone input to affect the state and output of your program._
