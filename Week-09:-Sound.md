@@ -64,3 +64,5 @@ There are two sketches due next week. Post the links to their github repos in Ca
 2. [w09e_classesAndSound](https://github.com/whoisbma/Code_1_FA19/tree/master/w09_sound/w09e_classesAndSound) acts as a kind of random composition generator - creating sounds based on ball objects colliding with the bounds of the canvas. Create your own sketch with audio where a unique composition is created based on user input and/or emergent behavior. 
 
 If you fulfill the requirements of the second sketch in your first, you can just submit the one and it will count for both.
+
+Extra credit: in either sketch, use the microphone input to affect the state and output of your program.
