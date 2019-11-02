@@ -7,8 +7,13 @@
 * [Open source software](https://en.wikipedia.org/wiki/Open-source_software)
 * Using the [Sound](https://processing.org/reference/libraries/sound/index.html) included library
 * Using the [Minim](http://code.compartmental.net/tools/minim/) contributed library
+* `this` as an instance of `PApplet`
 
 ## Review
+
+One quick note on the [SoundFile](https://processing.org/reference/libraries/sound/SoundFile.html) object - notice that the constructor requires you to pass `this` to it. This represents an instance of PApplet (Processing Applet) class. All of the code we write in Processing is actually a part of this class. 
+
+Passing a `PApplet` instance in the form of `this` is a fairly common occurrence in Processing libraries. 
 
 #### Sound resources:
 
