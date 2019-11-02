@@ -1,5 +1,6 @@
 ## Topics
 
+* Git and Github review
 * What are [libraries](https://processing.org/reference/libraries/)?
 * [Open source software](https://en.wikipedia.org/wiki/Open-source_software)
 * Using the [Sound](https://processing.org/reference/libraries/sound/index.html) included library
