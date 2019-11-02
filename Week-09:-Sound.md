@@ -7,6 +7,20 @@
 
 ## Review
 
+####
+
+#### Artists & projects with interesting use of audio:
+
+* [Ryoji Ikeda](https://en.wikipedia.org/wiki/Ryoji_Ikeda) - audio/visual artist
+  * [The Transfinite](https://www.youtube.com/watch?v=omDK2Cm2mwo)
+* [Patatap](https://www.patatap.com/) - a nice web audio/visual sampler
+* [Toshio Iwai](https://en.wikipedia.org/wiki/Toshio_Iwai) - interactive artist
+  * [Collection of works](https://youtu.be/UYeFf5a671o)
+  * [Electroplankton (Nintendo DS)](https://youtu.be/ttFoK8BTXM4)
+* [Daito Manabe's electric stimulus](https://youtu.be/pLAma-lrJRM)
+* [R. Luke Dubois' Kiss](https://vimeo.com/13792228)
+
+
 ## Resources
 
 Sound in Processing:
