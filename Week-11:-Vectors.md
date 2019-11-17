@@ -9,6 +9,10 @@
 * Using forces, incorporating mass, un-incorporating mass from 'gravity' force
 * Bouncing balls, attractors, mutually gravitational masses, flocking
 
+## Reference 
+
+[PVector Tutorial](https://github.com/whoisbma/Code_1_FA19/tree/master/w11_vectors)
+
 ## Reading
 
 Read the first two chapters of Daniel Shiffman's _The Nature of Code,_ following along with each of the examples. If you can, read the third and fourth chapters as well - the fourth should actually be somewhat of a review from Code 1 and is a great chance to have a solid recap. I highly recommend reading the entire book at some point.
