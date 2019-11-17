@@ -31,3 +31,7 @@ _The Nature of Code_ book includes a large number of sample sketches that you ca
 ## Examples
 
 The examples we went through in class are up in the repo here: [https://github.com/whoisbma/Code_1_FA19/tree/master/w11_vectors](https://github.com/whoisbma/Code_1_FA19/tree/master/w11_vectors)
+
+## Homework
+
+Please continue with and submit your in-class work. If you missed class, go back to an earlier class game sketch  (or just write a new simple game sketch) and replace any position or velocity variables with vectors. Add an acceleration vector and the addForce() method seen in the examples, and modify your sketch to add an acceleration force based on some criteria. Use forces to make certain objects follow others - for example a zombie game where the player has to get away from slowly advancing enemies, or a game where a dropped piece of food suddenly attracts a bird that eats it.
