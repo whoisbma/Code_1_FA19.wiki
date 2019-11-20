@@ -11,8 +11,8 @@
 
 ## Reference 
 
-[PVector Tutorial](https://github.com/whoisbma/Code_1_FA19/tree/master/w11_vectors)
-[Daniel Shiffman video playlist on vectors](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZwSmtE13iJBcoI-r4y7iEc)
+* [PVector Tutorial](https://github.com/whoisbma/Code_1_FA19/tree/master/w11_vectors)
+* [Daniel Shiffman video playlist on vectors](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZwSmtE13iJBcoI-r4y7iEc)
 
 ## Reading
 
