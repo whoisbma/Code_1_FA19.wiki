@@ -1,15 +1,21 @@
 ## Topics
 
-* Easing
-* atan()
-* 3D
-* Noise
-* PGraphics
+* Easing vs. lerping
+* Arctangent, [atan2()](https://processing.org/reference/atan2_.html)
+* 3D, vertices, color interpolation
+* [Noise](https://processing.org/reference/noise_.html)
+* [PGraphics](https://processing.org/reference/PGraphics.html)
 
-PGraphics object.
+## Reference
 
-[https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_09)
+* [Processing 3D tutorial](https://processing.org/tutorials/p3d/)
+* [Processing shaders tutorial](https://processing.org/tutorials/pshader/)
+* [Perlin Noise article on Wikipedia](https://en.wikipedia.org/wiki/Perlin_noise)
 
-[https://github.com/whoisbma/Code_2_SP19/tree/master/Week_11](https://github.com/whoisbma/Code_2_SP19/tree/master/Week_11)
+## Examples
 
-[https://github.com/whoisbma/Code_1_FA17/tree/master/week-10](https://github.com/whoisbma/Code_1_FA17/tree/master/week-10)
+Examples from class are up at [https://github.com/whoisbma/Code_1_FA19/tree/master/w12_advanced](https://github.com/whoisbma/Code_1_FA19/tree/master/w12_advanced).
+
+## Homework
+
+Please submit a sketch showing an experiment with one or more of these techniques we covered in class.
